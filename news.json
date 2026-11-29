@@ -1,42 +1,10 @@
 {
- "updated": "2026-11-28T03:24:43.534Z",
+ "updated": "2026-11-29T02:23:58.649Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
-  {
-   "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-   "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-   "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o",
-   "published": "2026-11-26T19:55:58.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-   "summary": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
-   "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o",
-   "published": "2026-11-27T00:58:49.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "UK to pay 'participation' fee to deliver EU deals",
-   "summary": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
-   "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego",
-   "published": "2026-11-26T23:17:12.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Asia made a big AI bet on Nvidia. What happens now?",
-   "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-   "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
-   "published": "2026-11-26T23:08:12.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
   {
    "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
    "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
@@ -46,12 +14,36 @@
    "section": "business"
   },
   {
-   "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-   "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo",
-   "published": "2026-11-27T00:02:19.000Z",
+   "title": "Being scammed is 'such a challenge to overcome'",
+   "summary": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko",
+   "published": "2026-11-28T15:05:00.000Z",
    "source": "BBC",
    "section": "business"
+  },
+  {
+   "title": "Butcher blames costs for closure after 127 years",
+   "summary": "Bennett Butchers in Spalding says rises in National Insurance and energy have made it \"unviable\".",
+   "link": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo",
+   "published": "2026-11-28T07:18:47.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Pensions and benefits services still down after 'cyber incident'",
+   "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+   "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
+   "published": "2026-11-28T16:01:09.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+   "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+   "published": "2026-11-28T11:35:34.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
@@ -62,58 +54,42 @@
    "section": "tech"
   },
   {
-   "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-   "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-   "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
-   "published": "2026-11-26T09:27:44.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-   "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-   "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
-   "published": "2026-11-27T21:55:53.000Z",
+   "title": "Argentina's bid to stop Falklands oil drilling rejected",
+   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
+   "published": "2026-11-28T18:01:05.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
-   "published": "2026-11-27T18:00:40.000Z",
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+   "published": "2026-11-28T16:53:20.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-   "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o",
-   "published": "2026-11-27T18:42:50.000Z",
+   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
+   "published": "2026-11-28T10:34:58.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-   "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-   "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo",
-   "published": "2026-11-27T20:06:31.000Z",
+   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+   "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
+   "published": "2026-11-28T14:10:01.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-   "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo",
-   "published": "2026-11-28T00:56:55.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-   "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-   "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
-   "published": "2026-11-28T00:05:17.000Z",
+   "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+   "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+   "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko",
+   "published": "2026-11-28T07:31:14.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -126,6 +102,14 @@
    "section": "business"
   },
   {
+   "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+   "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+   "published": "2026-11-29T02:03:19.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
    "title": "The strategy behind those Black Friday deals",
    "summary": "We get the inside scoop in how a Black Friday discount deal comes together.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals",
@@ -134,12 +118,20 @@
    "section": "business"
   },
   {
-   "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
-   "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
-   "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
-   "published": "2026-11-26T05:23:18.000Z",
+   "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
+   "summary": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington, D.C., next week facing tough questions from lawmakers.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
+   "published": "2026-11-28T12:39:37.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
+  },
+  {
+   "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+   "summary": "Mathematicians are trying to work out whether AI really has solved a century old problem.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
+   "published": "2026-11-28T12:39:26.000Z",
+   "source": "NPR",
+   "section": "tech"
   },
   {
    "title": "Screen-free tweens try their hand at Dungeons & Dragons",
@@ -150,44 +142,12 @@
    "section": "tech"
   },
   {
-   "title": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
-   "summary": "The Trump administration gave Elon Musk's SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a move that has raised skepticism among scientists.",
-   "link": "https://www.npr.org/2026/11/26/g-s1-155940/fcc-spacex-satellites-data-centers-in-space",
-   "published": "2026-11-26T06:53:09.000Z",
+   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+   "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+   "published": "2026-11-28T11:32:37.000Z",
    "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "How to talk AI around the Thanksgiving table",
-   "summary": "You're gathered with family this Thanksgiving when the topic of AI comes up. How can you have a productive, fact-based conversation?",
-   "link": "https://www.npr.org/2026/11/25/nx-s1-6053216/how-to-talk-ai-around-the-thanksgiving-table",
-   "published": "2026-11-25T21:33:59.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "What to know before using AI agents for Black Friday shopping",
-   "summary": "59% of U.S. shoppers plan to use AI for holiday shopping this weekend, according to the National Retail Federation",
-   "link": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
-   "published": "2026-11-25T13:51:56.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Buying new things feels wonderful. But it can also be a trap",
-   "summary": "Constantly buying new things can be problematic, says journalist Eric Athas, author of the new book \"Saying No to New.\" Here's how to break the cycle and find joy in what you already have.",
-   "link": "https://www.npr.org/2026/11/25/nx-s1-6052361/buying-new-things-feels-wonderful-can-be-trap-break-the-cycle",
-   "published": "2026-11-25T10:02:00.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "How high technology is changing cargo crime",
-   "summary": "Truckloads of turkey and bourbon are getting stolen in transit. Cargo theft of food and beverages are on the rise in part because the goods are hard to trace.",
-   "link": "https://www.npr.org/2026/11/24/nx-s1-6051029/how-high-technology-is-changing-cargo-crime",
-   "published": "2026-11-24T22:49:10.000Z",
-   "source": "NPR",
-   "section": "tech"
+   "section": "world"
   },
   {
    "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
@@ -198,42 +158,34 @@
    "section": "world"
   },
   {
+   "title": "Why Spain's upcoming election matters to the world",
+   "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+   "published": "2026-11-28T22:31:17.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+   "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+   "published": "2026-11-28T22:24:42.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Sudan's lost generation: War is stealing the childhood of millions",
+   "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+   "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+   "published": "2026-11-27T22:54:53.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
    "title": "As UN Secretary General's last day approaches, search for his replacement continues",
    "summary": "The UN Secretary General's term ends this year, but the big powers at the UN have been unable to agree on a replacement. UN watchers worry that there will be little time to get up to speed.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
    "published": "2026-11-27T09:46:13.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-   "summary": "Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday. He was 80.",
-   "link": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
-   "published": "2026-11-27T06:12:45.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
-   "summary": "As the fast-moving outbreak continues to spread in eastern Congo, fighting between rebels and the army is disrupting efforts to contain the spread of the disease.",
-   "link": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
-   "published": "2026-11-26T13:47:09.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-   "summary": "Leader Kim Jong Un reportedly visited facilities that produce nuclear ingredients and called for building more nuclear weapons to cope with threats from the U.S. and South Korea.",
-   "link": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-   "published": "2026-11-26T13:31:28.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
-   "summary": "The East Coast's weather is a major concern this holiday, as it could lead to coastal flooding. And, the judge says the FCC can't punish ABC for satire Trump doesn't like.",
-   "link": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
-   "published": "2026-11-26T12:24:29.000Z",
    "source": "NPR",
    "section": "world"
   }
