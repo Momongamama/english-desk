@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:50:56.523Z",
+ "updated": "2026-11-30T21:38:37.717Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,13 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Follow the Money: The jumper you bought and sent back",
+     "summary": "The Black Friday and Cyber Monday sales are over, but the parcels are still moving.",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqmk5s.mp3",
+     "published": "2026-11-30T21:30:00.000Z",
+     "duration": 1048
+    },
     {
      "title": "What do cyber-attacks and outages mean for critical infrastructure?",
      "summary": "In recent weeks, cyber-attacks have reportedly targeted institutions including the CIA, the FBI and the European Commission, as well as oil tankers.",
@@ -48,14 +55,6 @@
      "published": "2026-11-23T21:30:00.000Z",
      "duration": 1048,
      "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-where-did-trumps-tariff-refunds-go/id261786876?i=1000803671936&uo=4"
-    },
-    {
-     "title": "Can Chile turn methane into money?",
-     "summary": "Methane emissions from farm waste and landfill sites are being turned into fuel in Chile.",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppf6j7.mp3",
-     "published": "2026-11-22T21:30:00.000Z",
-     "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/can-chile-turn-methane-into-money/id261786876?i=1000803561854&uo=4"
     }
    ]
   },
@@ -72,8 +71,7 @@
      "summary": "What happens when an ecological problem becomes big business? On today’s episode: Inside Maui’s booming venison biz, where invasive deer are becoming a hot…",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/1f305ee3-77ae-400c-9559-1dbdc3d43268/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=1f305ee3-77ae-400c-9559-1dbdc3d43268&feed=IFy3imsg&t=podcast&e=nx-s1-6054930&p=510325&d=513&size=8219672",
      "published": "2026-11-30T08:00:00.000Z",
-     "duration": 513,
-     "apple": "https://podcasts.apple.com/us/podcast/the-killing-of-an-invasive-deer/id1320118593?i=1000804272527&uo=4"
+     "duration": 513
     },
     {
      "title": "How a record El Niño is hitting your wallet",
