@@ -1,47 +1,39 @@
 {
- "updated": "2026-11-29T08:43:16.757Z",
+ "updated": "2026-11-30T02:49:52.997Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
+   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
+   "published": "2026-11-30T00:02:13.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "What's a tax code? And why you should check yours",
+   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
+   "published": "2026-11-30T00:01:31.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
    "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
-   "published": "2026-11-29T06:55:43.000Z",
+   "published": "2026-11-29T08:54:20.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-   "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
+   "title": "Why solo dining is a rising self-care trend",
+   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo",
-   "published": "2026-11-27T10:10:36.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Independent shops pin hopes on Christmas events",
-   "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
-   "link": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o",
-   "published": "2026-11-29T07:36:49.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "How to cut the cost of Christmas, from dinners to days out",
-   "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
-   "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo",
-   "published": "2026-11-29T07:08:06.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Being scammed is 'such a challenge to overcome'",
-   "summary": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko",
-   "published": "2026-11-28T15:05:00.000Z",
+   "published": "2026-11-29T14:37:52.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -70,60 +62,76 @@
    "section": "tech"
   },
   {
-   "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-   "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-   "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
-   "published": "2026-11-29T07:19:21.000Z",
+   "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+   "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo",
+   "published": "2026-11-27T00:02:19.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Asia made a big AI bet on Nvidia. What happens now?",
+   "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+   "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
+   "published": "2026-11-26T23:08:12.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+   "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+   "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
+   "published": "2026-11-26T09:27:44.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+   "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+   "published": "2026-11-29T14:47:03.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
-   "published": "2026-11-28T23:14:55.000Z",
+   "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
+   "published": "2026-11-29T23:19:35.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Spaniards vote in general election with PM Sanchez in tight race",
-   "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-   "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
-   "published": "2026-11-29T08:04:28.000Z",
+   "title": "Harry Styles fan injured after falling from balcony at concert",
+   "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko",
+   "published": "2026-11-29T21:00:57.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-   "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-   "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
-   "published": "2026-11-28T19:54:16.000Z",
+   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+   "published": "2026-11-29T21:25:49.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-   "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-   "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
-   "published": "2026-11-29T02:17:31.000Z",
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
+   "published": "2026-11-29T17:36:28.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Google halts 'illegal construction' of Belgian AI data centre",
-   "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
-   "published": "2026-11-29T02:28:05.000Z",
+   "title": "Kim Jong Un to visit China, says state media",
+   "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+   "published": "2026-11-30T02:41:45.000Z",
    "source": "BBC",
    "section": "world"
-  },
-  {
-   "title": "Can luxury save Macy's?",
-   "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-   "published": "2026-11-27T10:01:00.000Z",
-   "source": "NPR",
-   "section": "business"
   },
   {
    "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
@@ -134,12 +142,52 @@
    "section": "business"
   },
   {
+   "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+   "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+   "published": "2026-11-29T13:31:15.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "Can luxury save Macy's?",
+   "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point.",
+   "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
+   "published": "2026-11-27T10:01:00.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
    "title": "The strategy behind those Black Friday deals",
    "summary": "We get the inside scoop in how a Black Friday discount deal comes together.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals",
    "published": "2026-11-27T09:46:04.000Z",
    "source": "NPR",
    "section": "business"
+  },
+  {
+   "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
+   "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
+   "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
+   "published": "2026-11-26T05:23:18.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "How Jensen Huang's return as NVIDIA's CEO is going over in China",
+   "summary": "In China, Jensen Huang's return as Nvidia CEO is being met with a mixed reaction – as Beijing weighs whether it wants the US company's chips at all.",
+   "link": "https://www.npr.org/2026/11/25/nx-s1-6053915/how-jensen-huangs-return-as-nvidias-ceo-is-going-over-in-china",
+   "published": "2026-11-25T23:01:09.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "Why women in tech are reluctant to talk about Nvidia boss's conduct",
+   "summary": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct,…",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct",
+   "published": "2026-11-29T22:20:48.000Z",
+   "source": "NPR",
+   "section": "tech"
   },
   {
    "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
@@ -158,58 +206,50 @@
    "section": "tech"
   },
   {
-   "title": "Screen-free tweens try their hand at Dungeons & Dragons",
-   "summary": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-   "published": "2026-11-27T10:00:00.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-   "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-   "published": "2026-11-28T11:32:37.000Z",
+   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+   "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+   "published": "2026-11-29T11:46:08.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-   "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-   "published": "2026-11-27T11:49:50.000Z",
+   "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+   "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+   "published": "2026-11-29T11:29:44.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Why Spain's upcoming election matters to the world",
-   "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-   "published": "2026-11-28T22:31:17.000Z",
+   "title": "Spaniards vote in contentious election that could see far-right gains",
+   "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+   "published": "2026-11-29T09:38:16.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-   "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-   "published": "2026-11-28T22:24:42.000Z",
+   "title": "Spain's conservative party wins, but will need far-right to govern",
+   "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+   "published": "2026-11-29T22:23:49.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Sudan's lost generation: War is stealing the childhood of millions",
-   "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-   "published": "2026-11-27T22:54:53.000Z",
+   "title": "Communities say race for Congo's cobalt is poisoning their lives",
+   "summary": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+   "published": "2026-11-29T22:20:49.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "As UN Secretary General's last day approaches, search for his replacement continues",
-   "summary": "The UN Secretary General's term ends this year, but the big powers at the UN have been unable to agree on a replacement. UN watchers worry that there will be little time to get up to speed.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
-   "published": "2026-11-27T09:46:13.000Z",
+   "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+   "summary": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+   "published": "2026-11-29T22:20:43.000Z",
    "source": "NPR",
    "section": "world"
   }
