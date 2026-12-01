@@ -1,121 +1,97 @@
 {
- "updated": "2026-11-30T09:50:54.317Z",
+ "updated": "2026-12-01T10:03:31.215Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-   "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
-   "published": "2026-11-30T09:13:09.000Z",
+   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+   "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo",
+   "published": "2026-12-01T07:59:30.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer",
+   "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+   "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
+   "published": "2026-12-01T09:19:50.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Thames Water's lenders submit last ditch rescue plan",
+   "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
+   "published": "2026-12-01T09:37:26.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
+   "published": "2026-12-01T08:40:34.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects",
+   "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no",
+   "published": "2026-12-01T09:53:11.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
+   "published": "2026-12-01T09:43:07.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "DWP cyber attack likely carried out using AI, says Burnham",
+   "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
+   "published": "2026-11-30T18:23:03.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
    "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
-   "published": "2026-11-30T09:38:19.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-   "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
-   "published": "2026-11-30T00:02:13.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Are you paying too much tax? Here's how to check",
-   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
-   "published": "2026-11-30T09:33:20.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-   "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o",
-   "published": "2026-11-30T06:07:45.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Pensions and benefits services still down after 'cyber incident'",
-   "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-   "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
-   "published": "2026-11-28T16:01:09.000Z",
+   "published": "2026-11-30T10:17:10.000Z",
    "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-   "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-   "published": "2026-11-28T11:35:34.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-   "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-   "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o",
-   "published": "2026-11-30T06:29:34.000Z",
+   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+   "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo",
+   "published": "2026-12-01T09:58:55.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Harry Styles fan injured after falling from balcony at concert",
-   "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-   "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko",
-   "published": "2026-11-29T21:00:57.000Z",
+   "title": "Estonia's border shutdown with Russia poses dilemma for families",
+   "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+   "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo",
+   "published": "2026-11-30T22:03:24.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-   "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
-   "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo",
-   "published": "2026-11-30T05:19:34.000Z",
+   "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+   "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o",
+   "published": "2026-12-01T06:12:20.000Z",
    "source": "BBC",
    "section": "world"
-  },
-  {
-   "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-   "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-   "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do",
-   "published": "2026-11-30T05:46:03.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-   "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o",
-   "published": "2026-11-30T06:28:29.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Holiday season spending expected to break records",
-   "summary": "Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
-   "published": "2026-11-30T09:38:09.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "What Black Friday spending surge says about the state of the U.S. economy",
-   "summary": "NPR's Steve Inskeep speaks with David Wessel of the Brookings Institution about what early holiday shopping data say about consumer sentiment and the health of the economy.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy",
-   "published": "2026-11-30T09:37:58.000Z",
-   "source": "NPR",
-   "section": "business"
   },
   {
    "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
@@ -134,6 +110,62 @@
    "section": "business"
   },
   {
+   "title": "Can luxury save Macy's?",
+   "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point.",
+   "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
+   "published": "2026-11-27T10:01:00.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "The strategy behind those Black Friday deals",
+   "summary": "We get the inside scoop in how a Black Friday discount deal comes together.",
+   "link": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals",
+   "published": "2026-11-27T09:46:04.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
+   "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
+   "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
+   "published": "2026-11-26T05:23:18.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "How Jensen Huang's return as NVIDIA's CEO is going over in China",
+   "summary": "In China, Jensen Huang's return as Nvidia CEO is being met with a mixed reaction – as Beijing weighs whether it wants the US company's chips at all.",
+   "link": "https://www.npr.org/2026/11/25/nx-s1-6053915/how-jensen-huangs-return-as-nvidias-ceo-is-going-over-in-china",
+   "published": "2026-11-25T23:01:09.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "Canadian government detects suspected AI-assisted cyberattack",
+   "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+   "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+   "published": "2026-12-01T06:21:51.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
+   "title": "Anthropic has found a theoretical way to crack advanced encryption",
+   "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "published": "2026-11-30T20:10:35.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
+   "title": "Who will clean up when AI data centers become obsolete?",
+   "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+   "published": "2026-11-30T10:00:00.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
    "title": "Why women in tech are reluctant to talk about Nvidia boss's conduct",
    "summary": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct,…",
    "link": "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct",
@@ -142,66 +174,42 @@
    "section": "tech"
   },
   {
-   "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
-   "summary": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington, D.C., next week facing tough questions from lawmakers.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
-   "published": "2026-11-28T12:39:37.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
-   "summary": "Mathematicians are trying to work out whether AI really has solved a century old problem.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
-   "published": "2026-11-28T12:39:26.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-   "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-   "published": "2026-11-30T08:40:34.000Z",
+   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+   "summary": "China has long been North Korea's main diplomatic backer and economic pipeline.",
+   "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+   "published": "2026-12-01T01:47:24.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Spain's conservative party wins, but will need far-right to govern",
-   "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
-   "published": "2026-11-29T22:23:49.000Z",
+   "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+   "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+   "published": "2026-11-30T20:46:16.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
-   "published": "2026-11-29T11:46:08.000Z",
+   "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+   "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+   "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+   "published": "2026-11-30T15:52:50.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-   "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-   "published": "2026-11-29T11:29:44.000Z",
+   "title": "Ukrainians adapt to Russian attacks on railway system",
+   "summary": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+   "published": "2026-12-01T09:45:02.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Former Philippine President Rodrigo Duterte's ICC trial set to begin",
-   "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/former-philippine-president-rodrigo-dutertes-icc-trial-set-to-begin",
-   "published": "2026-11-30T09:38:19.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Top Shanghai official is latest target of Xi Jinping's anti-corruption campaign",
-   "summary": "A surprise corruption investigation targets Shanghai's top official, widening Chinese leader Xi Jinping's sweeping anti-corruption campaign ahead of next year's Communist Party Congress.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6055557/top-shanghai-official-is-latest-target-of-xi-jinpings-anti-corruption-campaign",
-   "published": "2026-11-30T09:38:15.000Z",
+   "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+   "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+   "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+   "published": "2026-11-30T12:20:11.000Z",
    "source": "NPR",
    "section": "world"
   }

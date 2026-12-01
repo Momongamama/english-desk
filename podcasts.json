@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:38:37.717Z",
+ "updated": "2026-12-01T10:03:34.712Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,7 +14,8 @@
      "summary": "The Black Friday and Cyber Monday sales are over, but the parcels are still moving.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqmk5s.mp3",
      "published": "2026-11-30T21:30:00.000Z",
-     "duration": 1048
+     "duration": 1048,
+     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-jumper-you-bought-and-sent-back/id261786876?i=1000804933645&uo=4"
     },
     {
      "title": "What do cyber-attacks and outages mean for critical infrastructure?",
@@ -67,11 +68,20 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
+     "summary": "It’s time for another Indicator Quiz! On today’s quiz, we’re testing an econ teacher who moonlights as a DJ.",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/4d9f4b27-d336-46b9-83ac-ca3551abd33f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=4d9f4b27-d336-46b9-83ac-ca3551abd33f&feed=IFy3imsg&t=podcast&e=nx-s1-6059392&p=510325&d=599&size=9598916",
+     "published": "2026-12-01T08:00:00.000Z",
+     "duration": 599,
+     "apple": "https://podcasts.apple.com/us/podcast/data-center-backlash-gta-vi-and-an-econ-teacher-from-jersey/id1320118593?i=1000804951374&uo=4"
+    },
+    {
      "title": "The Killing of an Invasive Deer",
      "summary": "What happens when an ecological problem becomes big business? On today’s episode: Inside Maui’s booming venison biz, where invasive deer are becoming a hot…",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/1f305ee3-77ae-400c-9559-1dbdc3d43268/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=1f305ee3-77ae-400c-9559-1dbdc3d43268&feed=IFy3imsg&t=podcast&e=nx-s1-6054930&p=510325&d=513&size=8219672",
      "published": "2026-11-30T08:00:00.000Z",
-     "duration": 513
+     "duration": 513,
+     "apple": "https://podcasts.apple.com/us/podcast/the-killing-of-an-invasive-deer/id1320118593?i=1000804272527&uo=4"
     },
     {
      "title": "How a record El Niño is hitting your wallet",
@@ -104,14 +114,6 @@
      "published": "2026-11-23T08:00:00.000Z",
      "duration": 548,
      "apple": "https://podcasts.apple.com/us/podcast/how-american-money-is-changing-europes-defense-strategy/id1320118593?i=1000803207274&uo=4"
-    },
-    {
-     "title": "Tech blackouts, Black Friday fake-outs, and C-suite tariff cash-outs",
-     "summary": "This week’s indicators: Software outages are piling up, Black Friday deals might not actually be Black Friday deals, and companies are cashing in on tariff…",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/ace46736-91bd-469d-9cc8-711ca5b95dd0/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=ace46736-91bd-469d-9cc8-711ca5b95dd0&feed=IFy3imsg&t=podcast&e=nx-s1-6047743&p=510325&d=564&size=9026751",
-     "published": "2026-11-20T08:00:00.000Z",
-     "duration": 564,
-     "apple": "https://podcasts.apple.com/us/podcast/tech-blackouts-black-friday-fake-outs-and-c-suite/id1320118593?i=1000803012898&uo=4"
     }
    ]
   }
