@@ -1,31 +1,23 @@
 {
- "updated": "2026-12-01T10:03:31.215Z",
+ "updated": "2026-12-01T17:22:32.404Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-   "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-   "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo",
-   "published": "2026-12-01T07:59:30.000Z",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+   "published": "2026-12-01T17:00:47.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
-   "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
-   "published": "2026-12-01T09:19:50.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Thames Water's lenders submit last ditch rescue plan",
-   "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
-   "published": "2026-12-01T09:37:26.000Z",
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
+   "published": "2026-12-01T17:05:06.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -38,20 +30,36 @@
    "section": "business"
   },
   {
-   "title": "We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects",
-   "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no",
-   "published": "2026-12-01T09:53:11.000Z",
+   "title": "Ford to end car production in Germany after more than 100 years",
+   "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+   "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
+   "published": "2026-12-01T13:54:09.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-   "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
-   "published": "2026-12-01T09:43:07.000Z",
+   "title": "How Nvidia became a money-making machine worth trillions",
+   "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
+   "published": "2026-12-01T10:22:28.000Z",
    "source": "BBC",
    "section": "business"
+  },
+  {
+   "title": "Thames Water's lenders submit last ditch rescue plan",
+   "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
+   "published": "2026-12-01T10:46:08.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+   "published": "2026-12-01T12:44:26.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "DWP cyber attack likely carried out using AI, says Burnham",
@@ -70,74 +78,66 @@
    "section": "tech"
   },
   {
-   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-   "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
-   "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo",
-   "published": "2026-12-01T09:58:55.000Z",
+   "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+   "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+   "published": "2026-12-01T13:46:27.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Estonia's border shutdown with Russia poses dilemma for families",
-   "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-   "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo",
-   "published": "2026-11-30T22:03:24.000Z",
+   "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+   "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+   "published": "2026-12-01T12:57:05.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-   "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
-   "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o",
-   "published": "2026-12-01T06:12:20.000Z",
+   "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+   "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+   "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o",
+   "published": "2026-12-01T14:11:21.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-   "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
-   "published": "2026-11-29T13:31:15.000Z",
+   "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+   "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+   "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo",
+   "published": "2026-12-01T15:58:01.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+   "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
+   "published": "2026-12-01T16:35:00.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+   "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+   "published": "2026-12-01T11:30:00.000Z",
    "source": "NPR",
    "section": "business"
   },
   {
-   "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-   "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-   "published": "2026-11-29T02:03:19.000Z",
+   "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+   "summary": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+   "published": "2026-12-01T10:00:00.000Z",
    "source": "NPR",
    "section": "business"
   },
   {
-   "title": "Can luxury save Macy's?",
-   "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-   "published": "2026-11-27T10:01:00.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "The strategy behind those Black Friday deals",
-   "summary": "We get the inside scoop in how a Black Friday discount deal comes together.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals",
-   "published": "2026-11-27T09:46:04.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
-   "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
-   "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
-   "published": "2026-11-26T05:23:18.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "How Jensen Huang's return as NVIDIA's CEO is going over in China",
-   "summary": "In China, Jensen Huang's return as Nvidia CEO is being met with a mixed reaction – as Beijing weighs whether it wants the US company's chips at all.",
-   "link": "https://www.npr.org/2026/11/25/nx-s1-6053915/how-jensen-huangs-return-as-nvidias-ceo-is-going-over-in-china",
-   "published": "2026-11-25T23:01:09.000Z",
+   "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+   "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "published": "2026-12-01T10:00:00.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -174,26 +174,18 @@
    "section": "tech"
   },
   {
-   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-   "summary": "China has long been North Korea's main diplomatic backer and economic pipeline.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-   "published": "2026-12-01T01:47:24.000Z",
+   "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+   "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+   "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+   "published": "2026-12-01T10:38:36.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-   "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-   "published": "2026-11-30T20:46:16.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-   "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-   "published": "2026-11-30T15:52:50.000Z",
+   "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+   "summary": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+   "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+   "published": "2026-12-01T12:12:59.000Z",
    "source": "NPR",
    "section": "world"
   },
@@ -206,10 +198,18 @@
    "section": "world"
   },
   {
-   "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-   "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-   "published": "2026-11-30T12:20:11.000Z",
+   "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
+   "summary": "China has long been North Korea's main diplomatic backer and economic pipeline.",
+   "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+   "published": "2026-12-01T01:47:24.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+   "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+   "published": "2026-11-30T20:46:16.000Z",
    "source": "NPR",
    "section": "world"
   }
