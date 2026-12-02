@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:25:43.840Z",
+ "updated": "2026-12-02T22:42:35.795Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,13 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Power Players: What did Warren Buffett do for the world of investing?",
+     "summary": "Warren Buffett, the \"Oracle of Omaha\" and one of the world's most successful investors, dies aged 96.",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr4c76.mp3",
+     "published": "2026-12-02T21:30:00.000Z",
+     "duration": 1674
+    },
     {
      "title": "Founders: Building WorldRemit after leaving Somaliland",
      "summary": "Ismail Ahmed founded WorldRemit after arriving in Britain from Somaliland.",
@@ -48,14 +55,6 @@
      "published": "2026-11-25T21:30:00.000Z",
      "duration": 1503,
      "apple": "https://podcasts.apple.com/us/podcast/power-players-why-did-trump-want-jensen-huang-back-at-nvidia/id261786876?i=1000804088595&uo=4"
-    },
-    {
-     "title": "Founders: How Whatnot built a live shopping giant",
-     "summary": "Grant LaFontaine is the co-founder and CEO of Whatnot, the live shopping platform where independent sellers generated more than $8 billion in sales last year.",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pppbbh.mp3",
-     "published": "2026-11-24T21:30:00.000Z",
-     "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/founders-how-whatnot-built-a-live-shopping-giant/id261786876?i=1000803866216&uo=4"
     }
    ]
   },
