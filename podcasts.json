@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:05:19.700Z",
+ "updated": "2026-12-02T11:52:46.300Z",
  "shows": [
   {
    "id": "business-daily",
@@ -68,6 +68,14 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "The spite acquisition that launched Warren Buffett (encore)",
+     "summary": "Legendary investor Warren Buffett died Tuesday at the age of 96. Buffett led his company, Berkshire Hathaway, for six decades.",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6060852&p=510325&d=541&size=8666888",
+     "published": "2026-12-02T08:00:00.000Z",
+     "duration": 541,
+     "apple": "https://podcasts.apple.com/us/podcast/the-spite-acquisition-that-launched-warren-buffett-encore/id1320118593?i=1000805171625&uo=4"
+    },
+    {
      "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
      "summary": "It’s time for another Indicator Quiz! On today’s quiz, we’re testing an econ teacher who moonlights as a DJ.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/4d9f4b27-d336-46b9-83ac-ca3551abd33f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=4d9f4b27-d336-46b9-83ac-ca3551abd33f&feed=IFy3imsg&t=podcast&e=nx-s1-6059392&p=510325&d=599&size=9598916",
@@ -106,14 +114,6 @@
      "published": "2026-11-24T08:00:07.000Z",
      "duration": 569,
      "apple": "https://podcasts.apple.com/us/podcast/is-jensen-huang-too-big-to-fail/id1320118593?i=1000803699172&uo=4"
-    },
-    {
-     "title": "How American money is changing Europe's defense strategy",
-     "summary": "European Union countries are boosting their defense spending while billions of dollars in private American investment pour in.",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/684789e8-f22c-4d22-b71b-2e4288fcdc59/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=684789e8-f22c-4d22-b71b-2e4288fcdc59&feed=IFy3imsg&t=podcast&e=nx-s1-6048592&p=510325&d=548&size=8776811",
-     "published": "2026-11-23T08:00:00.000Z",
-     "duration": 548,
-     "apple": "https://podcasts.apple.com/us/podcast/how-american-money-is-changing-europes-defense-strategy/id1320118593?i=1000803207274&uo=4"
     }
    ]
   }
