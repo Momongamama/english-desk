@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:56:19.893Z",
+ "updated": "2026-12-03T21:04:54.779Z",
  "shows": [
   {
    "id": "business-daily",
@@ -10,6 +10,14 @@
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
     {
+     "title": "Jensen Huang in the Senate and remembering Warren Buffett",
+     "summary": "Jensen Huang, the embattled boss of US chip designer Nvidia, testifies before senators about what he knows about the smuggling of highly sensitive Nvidia…",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prc0x1.mp3",
+     "published": "2026-12-03T19:50:00.000Z",
+     "duration": 1560,
+     "apple": "https://podcasts.apple.com/us/podcast/jensen-huang-in-the-senate-and-remembering-warren-buffett/id261786876?i=1000805538951&uo=4"
+    },
+    {
      "title": "What did Warren Buffett do for investing?",
      "summary": "Warren Buffett, the \"Oracle of Omaha\" and one of the world's most successful investors, dies aged 96.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr4c76.mp3",
@@ -18,20 +26,20 @@
      "apple": "https://podcasts.apple.com/us/podcast/what-did-warren-buffett-do-for-investing/id261786876?i=1000805341080&uo=4"
     },
     {
-     "title": "Building WorldRemit after leaving Somaliland",
+     "title": "Founders: Building WorldRemit after leaving Somaliland",
      "summary": "Ismail Ahmed founded WorldRemit after arriving in Britain from Somaliland.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqvtt1.mp3",
      "published": "2026-12-01T21:30:00.000Z",
      "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/building-worldremit-after-leaving-somaliland/id261786876?i=1000805135830&uo=4"
+     "apple": "https://podcasts.apple.com/us/podcast/founders-building-worldremit-after-leaving-somaliland/id261786876?i=1000805135830&uo=4"
     },
     {
-     "title": "The jumper you bought and sent back",
+     "title": "Follow the Money: The jumper you bought and sent back",
      "summary": "The Black Friday and Cyber Monday sales are over, but the parcels are still moving.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqmk5s.mp3",
      "published": "2026-11-30T21:30:00.000Z",
      "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/the-jumper-you-bought-and-sent-back/id261786876?i=1000804933645&uo=4"
+     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-jumper-you-bought-and-sent-back/id261786876?i=1000804933645&uo=4"
     },
     {
      "title": "How vulnerable is critical infrastructure?",
@@ -48,14 +56,6 @@
      "published": "2026-11-26T21:30:00.000Z",
      "duration": 1229,
      "apple": "https://podcasts.apple.com/us/podcast/taking-stock-trump-brings-back-tariffs-and-tech-bosses/id261786876?i=1000804268983&uo=4"
-    },
-    {
-     "title": "Power Players: Why did Trump want Jensen Huang back at Nvidia?",
-     "summary": "President Trump says America needs to \"protect our geniuses\" and claims he helped bring Nvidia CEO Jensen Huang back, highlighting Nvidia's growing importance…",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppyl03.mp3",
-     "published": "2026-11-25T21:30:00.000Z",
-     "duration": 1503,
-     "apple": "https://podcasts.apple.com/us/podcast/power-players-why-did-trump-want-jensen-huang-back-at-nvidia/id261786876?i=1000804088595&uo=4"
     }
    ]
   },
