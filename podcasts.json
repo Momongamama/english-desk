@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:42:35.795Z",
+ "updated": "2026-12-03T10:36:13.383Z",
  "shows": [
   {
    "id": "business-daily",
@@ -10,11 +10,12 @@
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
     {
-     "title": "Power Players: What did Warren Buffett do for the world of investing?",
+     "title": "Power Players: What did Warren Buffett do for investing?",
      "summary": "Warren Buffett, the \"Oracle of Omaha\" and one of the world's most successful investors, dies aged 96.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr4c76.mp3",
      "published": "2026-12-02T21:30:00.000Z",
-     "duration": 1674
+     "duration": 1674,
+     "apple": "https://podcasts.apple.com/us/podcast/power-players-what-did-warren-buffett-do-for-investing/id261786876?i=1000805341080&uo=4"
     },
     {
      "title": "Founders: Building WorldRemit after leaving Somaliland",
@@ -67,6 +68,14 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "Canada wants the old America back",
+     "summary": "The U.S. and Canada’s economies used to be locked arm-in-arm. Now, the relationship is on the rocks.",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6058254&p=510325&d=590&size=9453048",
+     "published": "2026-12-03T08:00:01.000Z",
+     "duration": 590,
+     "apple": "https://podcasts.apple.com/us/podcast/canada-wants-the-old-america-back/id1320118593?i=1000804940062&uo=4"
+    },
+    {
      "title": "The spite acquisition that launched Warren Buffett (encore)",
      "summary": "Legendary investor Warren Buffett died Tuesday at the age of 96. Buffett led his company, Berkshire Hathaway, for six decades.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6060852&p=510325&d=541&size=8666888",
@@ -105,14 +114,6 @@
      "published": "2026-11-25T08:00:00.000Z",
      "duration": 508,
      "apple": "https://podcasts.apple.com/us/podcast/sorry-even-store-brands-are-expensive-now/id1320118593?i=1000803898709&uo=4"
-    },
-    {
-     "title": "Is Jensen Huang too big to fail?",
-     "summary": "A couple of weeks ago, Jensen Huang resigned as CEO of Nvidia due to a flurry of scandals. Now, Huang is back at the helm. So… what happened?",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/847a48ee-4e48-47d5-9d3a-ae9acac40684/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=847a48ee-4e48-47d5-9d3a-ae9acac40684&feed=IFy3imsg&t=podcast&e=nx-s1-6051562&p=510325&d=569&size=9111994",
-     "published": "2026-11-24T08:00:07.000Z",
-     "duration": 569,
-     "apple": "https://podcasts.apple.com/us/podcast/is-jensen-huang-too-big-to-fail/id1320118593?i=1000803699172&uo=4"
     }
    ]
   }
