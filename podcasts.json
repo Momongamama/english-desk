@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:04:54.779Z",
+ "updated": "2026-12-04T01:59:16.848Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,8 +14,7 @@
      "summary": "Jensen Huang, the embattled boss of US chip designer Nvidia, testifies before senators about what he knows about the smuggling of highly sensitive Nvidia…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prc0x1.mp3",
      "published": "2026-12-03T19:50:00.000Z",
-     "duration": 1560,
-     "apple": "https://podcasts.apple.com/us/podcast/jensen-huang-in-the-senate-and-remembering-warren-buffett/id261786876?i=1000805538951&uo=4"
+     "duration": 1560
     },
     {
      "title": "What did Warren Buffett do for investing?",
@@ -30,16 +29,14 @@
      "summary": "Ismail Ahmed founded WorldRemit after arriving in Britain from Somaliland.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqvtt1.mp3",
      "published": "2026-12-01T21:30:00.000Z",
-     "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/founders-building-worldremit-after-leaving-somaliland/id261786876?i=1000805135830&uo=4"
+     "duration": 1048
     },
     {
      "title": "Follow the Money: The jumper you bought and sent back",
      "summary": "The Black Friday and Cyber Monday sales are over, but the parcels are still moving.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqmk5s.mp3",
      "published": "2026-11-30T21:30:00.000Z",
-     "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-jumper-you-bought-and-sent-back/id261786876?i=1000804933645&uo=4"
+     "duration": 1048
     },
     {
      "title": "How vulnerable is critical infrastructure?",
