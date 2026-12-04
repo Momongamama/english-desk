@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:20:48.539Z",
+ "updated": "2026-12-04T21:31:27.780Z",
  "shows": [
   {
    "id": "business-daily",
@@ -10,12 +10,11 @@
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
     {
-     "title": "Jensen Huang in the Senate and remembering Warren Buffett",
+     "title": "Taking Stock: Jensen Huang in the Senate and remembering Warren Buffett",
      "summary": "Jensen Huang, the embattled boss of US chip designer Nvidia, testifies before senators about what he knows about the smuggling of highly sensitive Nvidia…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prc0x1.mp3",
      "published": "2026-12-03T19:50:00.000Z",
-     "duration": 1560,
-     "apple": "https://podcasts.apple.com/us/podcast/jensen-huang-in-the-senate-and-remembering-warren-buffett/id261786876?i=1000805538951&uo=4"
+     "duration": 1560
     },
     {
      "title": "Power Players: What did Warren Buffett do for investing?",
