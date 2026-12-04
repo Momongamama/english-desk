@@ -1,25 +1,81 @@
 {
- "updated": "2026-12-03T21:04:50.428Z",
+ "updated": "2026-12-04T10:44:10.428Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-   "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
-   "published": "2026-12-03T17:49:22.000Z",
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+   "published": "2026-12-04T10:18:39.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Tech companies issue urgent call for advanced security over AI threat",
-   "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
-   "published": "2026-12-03T14:55:41.000Z",
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+   "published": "2026-12-03T22:51:27.000Z",
    "source": "BBC",
    "section": "business"
+  },
+  {
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+   "published": "2026-12-04T10:09:32.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+   "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o",
+   "published": "2026-12-04T00:09:49.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Number of billionaires hits record high, banking giant says",
+   "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
+   "published": "2026-12-04T01:51:56.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Who are the winners and losers from the Scottish Budget?",
+   "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+   "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o",
+   "published": "2026-12-04T06:26:00.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Game companies told to do more to protect children from loot boxes",
+   "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno",
+   "published": "2026-12-04T10:31:29.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+   "published": "2026-12-04T07:16:32.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Why people see totally different social media comments",
+   "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
+   "published": "2026-12-04T00:14:54.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "China seeks to regulate relationships between humans and robots",
@@ -27,79 +83,55 @@
    "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
    "published": "2026-12-03T18:53:03.000Z",
    "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Licence fee decision will be made with cost of living in mind, PM says",
-   "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
-   "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo",
-   "published": "2026-12-03T17:51:43.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
-   "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-   "published": "2026-12-03T20:11:57.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
-   "published": "2026-12-03T07:12:58.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "What is the threat to online security and how worried should we be?",
-   "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o",
-   "published": "2026-12-03T17:33:59.000Z",
-   "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-   "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-   "published": "2026-12-03T09:48:56.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-   "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
-   "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
-   "published": "2026-12-03T00:52:38.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-   "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-   "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
-   "published": "2026-12-03T14:52:17.000Z",
+   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+   "published": "2026-12-04T09:21:24.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-   "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
-   "published": "2026-12-03T18:48:17.000Z",
+   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+   "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+   "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+   "published": "2026-12-04T04:38:48.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-   "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
-   "published": "2026-12-03T19:10:57.000Z",
+   "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+   "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+   "published": "2026-12-04T07:12:22.000Z",
    "source": "BBC",
    "section": "world"
+  },
+  {
+   "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+   "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+   "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+   "published": "2026-12-04T04:22:31.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "The Taliban didn't ban the use of women's names - but it's complicated",
+   "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+   "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o",
+   "published": "2026-12-03T22:59:13.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "AI agents can save you money — but this is what you have to give up",
+   "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+   "published": "2026-12-04T10:00:00.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
@@ -126,6 +158,38 @@
    "section": "business"
   },
   {
+   "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+   "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+   "published": "2026-12-01T18:10:24.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+   "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+   "published": "2026-12-01T11:30:00.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
+   "summary": "The National Security Agency says the AI labs have discovered a potential threat to encryption, targeting the mathematical underpinnings of the security of the entire internet.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
+   "published": "2026-12-04T09:42:10.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
+   "title": "Professor discusses the efforts underway to prepare for AI that can crack encryptions",
+   "summary": "NPR's A Martinez speaks with University of Michigan professor Chris Peikert on the importance of the U.S. government and U.S. tech companies transitioning to post-quantum cryptography.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions",
+   "published": "2026-12-04T09:42:05.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
    "title": "There's a better way to FaceTime with your grandkids",
    "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
    "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
@@ -142,26 +206,26 @@
    "section": "tech"
   },
   {
-   "title": "Why Nvidia's AI chips matter to China's military, according to an expert",
-   "summary": "Gregory Allen, who helped develop AI weapons at the Pentagon, explains why advanced American chips reaching China could threaten U.S. military superiority.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
-   "published": "2026-12-02T09:42:54.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-   "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states.",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-   "published": "2026-12-03T14:26:00.000Z",
+   "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+   "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+   "published": "2026-12-04T10:00:00.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-   "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-   "published": "2026-12-03T06:55:46.000Z",
+   "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+   "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+   "published": "2026-12-04T07:12:34.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+   "published": "2026-12-04T06:32:22.000Z",
    "source": "NPR",
    "section": "world"
   },
@@ -174,26 +238,18 @@
    "section": "world"
   },
   {
+   "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+   "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+   "published": "2026-12-03T14:26:00.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
    "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
    "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
    "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
    "published": "2026-12-03T12:24:02.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-   "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-   "published": "2026-12-03T11:44:42.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-   "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
-   "published": "2026-12-03T06:42:51.000Z",
    "source": "NPR",
    "section": "world"
   }
