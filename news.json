@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-05T08:59:58.063Z",
+ "updated": "2026-12-06T02:30:54.705Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
-   "published": "2026-12-05T01:32:28.000Z",
+   "title": "Do you need a back-up bank account? Why millions of people already have one",
+   "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+   "published": "2026-12-06T00:57:49.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -54,10 +54,26 @@
    "section": "business"
   },
   {
+   "title": "Hits, misses and hidden gems - the games that made 2026",
+   "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+   "published": "2026-12-06T00:37:46.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+   "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+   "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+   "published": "2026-12-05T20:56:26.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-   "published": "2026-12-05T06:57:02.000Z",
+   "published": "2026-12-05T10:59:40.000Z",
    "source": "BBC",
    "section": "tech"
   },
@@ -78,34 +94,34 @@
    "section": "tech"
   },
   {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-   "published": "2026-12-04T12:41:08.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Game companies told to do more to protect children from loot boxes",
-   "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno",
-   "published": "2026-12-04T10:31:29.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-   "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
-   "published": "2026-12-05T03:44:06.000Z",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+   "published": "2026-12-05T21:48:29.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-   "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-   "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
-   "published": "2026-12-05T05:25:10.000Z",
+   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+   "published": "2026-12-05T20:46:13.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+   "published": "2026-12-05T23:09:51.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
+   "published": "2026-12-05T10:04:08.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -113,25 +129,25 @@
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-   "published": "2026-12-05T08:40:39.000Z",
+   "published": "2026-12-05T19:04:15.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-   "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go",
-   "published": "2026-12-04T19:02:19.000Z",
+   "title": "Hezbollah says it is launching political movement to defend its existence",
+   "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+   "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+   "published": "2026-12-05T18:55:01.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-   "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-   "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo",
-   "published": "2026-12-05T00:11:33.000Z",
-   "source": "BBC",
-   "section": "world"
+   "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+   "summary": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+   "published": "2026-12-05T12:39:55.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "How confidence hurts you (in sports betting)",
@@ -150,12 +166,20 @@
    "section": "business"
   },
   {
-   "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-   "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-   "published": "2026-12-03T19:17:02.000Z",
+   "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
+   "summary": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
+   "published": "2026-12-05T22:41:20.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
+  },
+  {
+   "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
+   "summary": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
+   "published": "2026-12-05T12:40:03.000Z",
+   "source": "NPR",
+   "section": "tech"
   },
   {
    "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
@@ -182,12 +206,28 @@
    "section": "tech"
   },
   {
-   "title": "Professor discusses the efforts underway to prepare for AI that can crack encryptions",
-   "summary": "NPR's A Martinez speaks with University of Michigan professor Chris Peikert on the importance of the U.S. government and U.S. tech companies transitioning to post-quantum cryptography.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions",
-   "published": "2026-12-04T09:42:05.000Z",
+   "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+   "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+   "published": "2026-12-05T12:00:00.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
+  },
+  {
+   "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+   "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member.",
+   "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+   "published": "2026-12-05T10:43:08.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Young Nigerians going off campus and getting online as social media industry booms",
+   "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+   "published": "2026-12-05T22:48:43.000Z",
+   "source": "NPR",
+   "section": "world"
   },
   {
    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
@@ -202,30 +242,6 @@
    "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
    "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
    "published": "2026-12-04T16:21:45.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
-   "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
-   "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
-   "published": "2026-12-04T11:40:42.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
-   "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-   "published": "2026-12-04T10:00:00.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-   "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-   "published": "2026-12-04T07:12:34.000Z",
    "source": "NPR",
    "section": "world"
   }
