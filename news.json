@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:30:54.705Z",
+ "updated": "2026-12-06T08:50:37.868Z",
  "sources": [
   "BBC",
   "NPR"
@@ -14,42 +14,34 @@
    "section": "business"
   },
   {
-   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-   "published": "2026-12-04T21:14:42.000Z",
+   "title": "Two British men freed after 18 years in Dubai prison",
+   "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
+   "published": "2026-12-06T07:34:17.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-   "published": "2026-12-05T02:34:15.000Z",
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+   "published": "2026-12-05T10:59:40.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "summary": "Economists had expected the economy to add 90,000 in the month.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
-   "published": "2026-12-04T14:59:42.000Z",
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+   "published": "2026-12-05T01:32:28.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Wall Street to launch all-night share trading",
-   "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-   "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
-   "published": "2026-12-04T13:26:00.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
-   "published": "2026-12-04T12:17:21.000Z",
+   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+   "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+   "published": "2026-12-05T03:44:06.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -70,18 +62,18 @@
    "section": "tech"
   },
   {
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-   "published": "2026-12-05T10:59:40.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
    "title": "The biggest revelations of Jensen Huang's week in Washington",
    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
    "published": "2026-12-05T02:08:26.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+   "published": "2026-12-04T21:14:42.000Z",
    "source": "BBC",
    "section": "tech"
   },
@@ -94,6 +86,14 @@
    "section": "tech"
   },
   {
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+   "published": "2026-12-06T08:13:55.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
    "title": "US military executes Fort Hood attacker by firing squad",
    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
@@ -102,10 +102,10 @@
    "section": "world"
   },
   {
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
-   "published": "2026-12-05T20:46:13.000Z",
+   "title": "Surfer dies in shark attack in eastern Australia",
+   "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+   "published": "2026-12-06T03:04:45.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -113,7 +113,7 @@
    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-   "published": "2026-12-05T23:09:51.000Z",
+   "published": "2026-12-06T03:21:21.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -126,18 +126,10 @@
    "section": "world"
   },
   {
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-   "published": "2026-12-05T19:04:15.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Hezbollah says it is launching political movement to defend its existence",
-   "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-   "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-   "published": "2026-12-05T18:55:01.000Z",
+   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+   "published": "2026-12-05T20:46:13.000Z",
    "source": "BBC",
    "section": "world"
   },
