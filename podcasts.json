@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:27:42.883Z",
+ "updated": "2026-12-07T09:49:04.473Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,14 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "The cult of the tech founder",
+     "summary": "Jensen Huang is in charge at Nvidia again after intervention from President Trump and a boardroom climbdown.",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prwkv8.mp3",
+     "published": "2026-12-06T21:30:00.000Z",
+     "duration": 1049,
+     "apple": "https://podcasts.apple.com/us/podcast/the-cult-of-the-tech-founder/id261786876?i=1000806133106&uo=4"
+    },
     {
      "title": "Taking Stock: Jensen Huang in the Senate and remembering Warren Buffett",
      "summary": "Jensen Huang, the embattled boss of US chip designer Nvidia, testifies before senators about what he knows about the smuggling of highly sensitive Nvidia…",
@@ -48,14 +56,6 @@
      "published": "2026-11-29T21:30:00.000Z",
      "duration": 1047,
      "apple": "https://podcasts.apple.com/us/podcast/how-vulnerable-is-critical-infrastructure/id261786876?i=1000804731429&uo=4"
-    },
-    {
-     "title": "Taking stock: Trump brings back tariffs and tech bosses",
-     "summary": "For Thanksgiving President Trump pardoned two turkeys and, seemingly, one tech boss: Jensen Huang.",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pq38zb.mp3",
-     "published": "2026-11-26T21:30:00.000Z",
-     "duration": 1229,
-     "apple": "https://podcasts.apple.com/us/podcast/taking-stock-trump-brings-back-tariffs-and-tech-bosses/id261786876?i=1000804268983&uo=4"
     }
    ]
   },
@@ -67,6 +67,14 @@
    "cors": true,
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
+    {
+     "title": "What the CVS breakup tells us about the state of healthcare",
+     "summary": "CVS spent billions turning itself into a healthcare empire. They didn’t just want pharmacies, they wanted every piece of the puzzle: insurance, clinics,…",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d571532d-cf9e-44d1-a254-4aecf46a8aea/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d571532d-cf9e-44d1-a254-4aecf46a8aea&feed=IFy3imsg&t=podcast&e=nx-s1-6063632&p=510325&d=536&size=8586202",
+     "published": "2026-12-07T08:00:00.000Z",
+     "duration": 536,
+     "apple": "https://podcasts.apple.com/us/podcast/what-the-cvs-breakup-tells-us-about-the-state-of-healthcare/id1320118593?i=1000805512728&uo=4"
+    },
     {
      "title": "Is America’s creative class shrinking?",
      "summary": "Is the creative class in the U.S. shrinking? It’s not easy to find out.",
@@ -106,14 +114,6 @@
      "published": "2026-11-30T08:00:00.000Z",
      "duration": 513,
      "apple": "https://podcasts.apple.com/us/podcast/the-killing-of-an-invasive-deer/id1320118593?i=1000804272527&uo=4"
-    },
-    {
-     "title": "How a record El Niño is hitting your wallet",
-     "summary": "Today we're bringing you an episode from our friends at Short Wave on the economic toll this year's El Niño could have.",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56259755-0133-4d54-9752-66b9f8d2f49e/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56259755-0133-4d54-9752-66b9f8d2f49e&feed=IFy3imsg&t=podcast&e=nx-s1-6048521&p=510325&d=605&size=9688777",
-     "published": "2026-11-27T08:00:00.000Z",
-     "duration": 605,
-     "apple": "https://podcasts.apple.com/us/podcast/how-a-record-el-ni%C3%B1o-is-hitting-your-wallet/id1320118593?i=1000803140301&uo=4"
     }
    ]
   }

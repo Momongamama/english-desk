@@ -1,31 +1,39 @@
 {
- "updated": "2026-12-07T02:44:18.752Z",
+ "updated": "2026-12-07T09:49:01.752Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+   "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+   "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+   "published": "2026-12-07T04:25:00.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Warning ticket prices will rise if more budget airlines collapse",
    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-   "published": "2026-12-07T00:05:38.000Z",
+   "published": "2026-12-07T09:09:20.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+   "title": "Three ways to spend less this December",
    "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
    "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
-   "published": "2026-12-07T00:05:33.000Z",
+   "published": "2026-12-07T09:11:39.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Business secretary warns against laws to slow AI development",
-   "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-   "published": "2026-12-06T14:43:37.000Z",
+   "title": "India wants to be a chip powerhouse. What's standing in its way?",
+   "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+   "published": "2026-12-07T00:28:13.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -36,22 +44,6 @@
    "published": "2026-12-06T18:46:09.000Z",
    "source": "BBC",
    "section": "business"
-  },
-  {
-   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-   "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-   "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
-   "published": "2026-12-06T12:58:27.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-   "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-   "published": "2026-12-07T00:28:13.000Z",
-   "source": "BBC",
-   "section": "tech"
   },
   {
    "title": "Hits, misses and hidden gems - the games that made 2026",
@@ -78,50 +70,42 @@
    "section": "tech"
   },
   {
-   "title": "Eisenkot says he's ready to form Israeli government",
-   "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+   "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+   "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-   "published": "2026-12-07T01:32:32.000Z",
+   "published": "2026-12-07T09:34:52.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
-   "published": "2026-12-06T18:02:44.000Z",
+   "title": "Zelensky warns UK that Russia 'hates you'",
+   "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
+   "published": "2026-12-07T07:41:57.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-   "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-   "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
-   "published": "2026-12-06T16:45:33.000Z",
+   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+   "published": "2026-12-07T00:45:21.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-   "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
-   "published": "2026-12-06T16:45:42.000Z",
+   "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+   "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+   "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
+   "published": "2026-12-07T07:39:15.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-   "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-   "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo",
-   "published": "2026-12-06T17:18:09.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-   "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
-   "published": "2026-12-06T17:18:08.000Z",
+   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+   "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+   "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
+   "published": "2026-12-07T07:27:16.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -134,42 +118,18 @@
    "section": "business"
   },
   {
+   "title": "Why 5 major U.S. stock exchanges are extending trading hours",
+   "summary": "NPR's Michel Martin speaks with Bloomberg equities reporter Yiqin Shen about why five major U.S. stock exchanges are switching to trading 23 hours a day, five days a week.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours",
+   "published": "2026-12-07T09:43:47.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
    "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
    "summary": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
    "published": "2026-12-05T12:39:55.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "How confidence hurts you (in sports betting)",
-   "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-   "published": "2026-12-04T12:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "AI agents can save you money — but this is what you have to give up",
-   "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
-   "published": "2026-12-04T10:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-   "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-   "published": "2026-12-03T19:17:02.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "New hires need critical-thinking skills more than AI tricks, companies say",
-   "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-   "published": "2026-12-02T10:00:00.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -202,14 +162,6 @@
    "summary": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
    "published": "2026-12-05T12:40:03.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-   "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-   "published": "2026-12-05T03:49:54.000Z",
    "source": "NPR",
    "section": "tech"
   },
@@ -254,10 +206,10 @@
    "section": "world"
   },
   {
-   "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-   "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
-   "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-   "published": "2026-12-06T08:53:14.000Z",
+   "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+   "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+   "published": "2026-12-06T22:49:03.000Z",
    "source": "NPR",
    "section": "world"
   }
