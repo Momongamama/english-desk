@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:49:04.473Z",
+ "updated": "2026-12-07T22:05:21.781Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,14 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Follow the Money: Why do real Christmas trees cost so much this year?",
+     "summary": "Most of Europe's Nordmann firs begin with a seed picked by hand from the top of a forty-metre tree in Georgia, around fifteen years before reaching your living…",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prxxxs.mp3",
+     "published": "2026-12-07T21:30:00.000Z",
+     "duration": 1048,
+     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-why-do-real-christmas-trees-cost-so/id261786876?i=1000806255094&uo=4"
+    },
     {
      "title": "The cult of the tech founder",
      "summary": "Jensen Huang is in charge at Nvidia again after intervention from President Trump and a boardroom climbdown.",
@@ -48,14 +56,6 @@
      "published": "2026-11-30T21:30:00.000Z",
      "duration": 1048,
      "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-jumper-you-bought-and-sent-back/id261786876?i=1000804933645&uo=4"
-    },
-    {
-     "title": "How vulnerable is critical infrastructure?",
-     "summary": "Recently, cyber-attacks have reportedly targeted institutions including the CIA, the FBI and the European Commission, while airports have faced disruption and…",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pq7zmc.mp3",
-     "published": "2026-11-29T21:30:00.000Z",
-     "duration": 1047,
-     "apple": "https://podcasts.apple.com/us/podcast/how-vulnerable-is-critical-infrastructure/id261786876?i=1000804731429&uo=4"
     }
    ]
   },
