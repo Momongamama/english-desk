@@ -1,33 +1,73 @@
 {
- "updated": "2026-12-07T09:49:01.752Z",
+ "updated": "2026-12-08T07:11:27.551Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-   "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
-   "published": "2026-12-07T04:25:00.000Z",
+   "title": "More than 10,000 homes built on flood-risk land this year",
+   "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+   "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo",
+   "published": "2026-12-08T01:30:12.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Warning ticket prices will rise if more budget airlines collapse",
-   "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-   "published": "2026-12-07T09:09:20.000Z",
+   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+   "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo",
+   "published": "2026-12-08T00:00:20.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Three ways to spend less this December",
-   "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
-   "published": "2026-12-07T09:11:39.000Z",
+   "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+   "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+   "published": "2026-12-08T01:09:29.000Z",
    "source": "BBC",
    "section": "business"
+  },
+  {
+   "title": "Social media to be banned for under-16s from May",
+   "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+   "published": "2026-12-07T22:30:03.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+   "summary": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+   "published": "2026-12-08T06:52:29.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+   "published": "2026-12-07T21:16:30.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Seven key questions about the UK's social media ban for under-16s",
+   "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
+   "published": "2026-12-07T22:30:14.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+   "published": "2026-12-07T10:47:52.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "India wants to be a chip powerhouse. What's standing in its way?",
@@ -35,85 +75,77 @@
    "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
    "published": "2026-12-07T00:28:13.000Z",
    "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Two years after Assad, optimism gives way to realism in Syria",
+   "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
+   "published": "2026-12-08T05:53:15.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+   "published": "2026-12-08T03:23:34.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+   "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
+   "published": "2026-12-08T05:00:20.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+   "published": "2026-12-07T20:04:54.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "North Koreans told to use app to donate for warships",
+   "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
+   "published": "2026-12-08T04:19:33.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Tesla and SpaceX call off a merger — at least for now",
+   "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+   "published": "2026-12-07T15:38:23.000Z",
+   "source": "NPR",
    "section": "business"
   },
   {
-   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-   "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
-   "published": "2026-12-06T18:46:09.000Z",
-   "source": "BBC",
+   "title": "How 23/5 stock trading could change the markets",
+   "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+   "published": "2026-12-07T21:13:50.000Z",
+   "source": "NPR",
    "section": "business"
   },
   {
-   "title": "Hits, misses and hidden gems - the games that made 2026",
-   "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-   "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
-   "published": "2026-12-06T10:17:43.000Z",
-   "source": "BBC",
-   "section": "tech"
+   "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+   "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+   "published": "2026-12-07T10:01:00.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
-   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-   "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-   "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
-   "published": "2026-12-05T20:56:26.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-   "published": "2026-12-05T10:59:40.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-   "published": "2026-12-07T09:34:52.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Zelensky warns UK that Russia 'hates you'",
-   "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
-   "published": "2026-12-07T07:41:57.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-   "published": "2026-12-07T00:45:21.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
-   "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
-   "published": "2026-12-07T07:39:15.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-   "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-   "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
-   "published": "2026-12-07T07:27:16.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
-   "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-   "published": "2026-12-06T10:00:00.000Z",
+   "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
+   "summary": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+   "published": "2026-12-07T10:00:00.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -126,12 +158,20 @@
    "section": "business"
   },
   {
-   "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
-   "summary": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
-   "published": "2026-12-05T12:39:55.000Z",
+   "title": "It's called '23/5' — and it marks a big change for stocks in the U.S.",
+   "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+   "published": "2026-12-06T10:00:00.000Z",
    "source": "NPR",
    "section": "business"
+  },
+  {
+   "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+   "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+   "published": "2026-12-07T10:00:00.000Z",
+   "source": "NPR",
+   "section": "tech"
   },
   {
    "title": "Inside a tech rehab center",
@@ -150,20 +190,28 @@
    "section": "tech"
   },
   {
-   "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
-   "summary": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
-   "published": "2026-12-05T22:41:20.000Z",
+   "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+   "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+   "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+   "published": "2026-12-07T15:38:13.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
   },
   {
-   "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
-   "summary": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
-   "published": "2026-12-05T12:40:03.000Z",
+   "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+   "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs.",
+   "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+   "published": "2026-12-07T13:51:42.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
+  },
+  {
+   "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+   "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+   "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+   "published": "2026-12-07T12:09:08.000Z",
+   "source": "NPR",
+   "section": "world"
   },
   {
    "title": "Israel's Gadi Eisenkot announces formation of government",
@@ -174,42 +222,18 @@
    "section": "world"
   },
   {
-   "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-   "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-   "published": "2026-12-06T20:46:57.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-   "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-   "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-   "published": "2026-12-06T17:13:38.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Israeli strike kills Hamas military chief in Gaza",
-   "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-   "published": "2026-12-06T14:55:35.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-   "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
-   "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-   "published": "2026-12-06T09:20:25.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
    "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
    "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
    "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
    "published": "2026-12-06T22:49:03.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
+   "summary": "Israeli opposition leader Gadi Eisenkot says he secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+   "published": "2026-12-06T20:46:57.000Z",
    "source": "NPR",
    "section": "world"
   }
