@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:44:35.806Z",
+ "updated": "2026-12-09T23:40:16.263Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,14 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Power Players: Will AI lead to more hacks?",
+     "summary": "After a year of major outages and cyberattacks, Rahul Tandon and Michelle Fleury speak to cybersecurity expert Kevin Mandia about whether AI could make future…",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psdsvf.mp3",
+     "published": "2026-12-09T23:13:00.000Z",
+     "duration": 1514,
+     "apple": "https://podcasts.apple.com/us/podcast/power-players-will-ai-lead-to-more-hacks/id261786876?i=1000806658368&uo=4"
+    },
     {
      "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
      "summary": "We meet Caecilia Chu, founder of one of Southeast Asia’s fastest-growing fintech companies, YouTrip.Growing up in a small public housing flat in Hong Kong, she…",
@@ -48,14 +56,6 @@
      "published": "2026-12-02T21:30:00.000Z",
      "duration": 1674,
      "apple": "https://podcasts.apple.com/us/podcast/power-players-what-did-warren-buffett-do-for-investing/id261786876?i=1000805341080&uo=4"
-    },
-    {
-     "title": "Founders: Building WorldRemit after leaving Somaliland",
-     "summary": "Ismail Ahmed founded WorldRemit after arriving in Britain from Somaliland.",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqvtt1.mp3",
-     "published": "2026-12-01T21:30:00.000Z",
-     "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/founders-building-worldremit-after-leaving-somaliland/id261786876?i=1000805135830&uo=4"
     }
    ]
   },
@@ -72,7 +72,8 @@
      "summary": "From price matching to privacy risks, AI agents are changing how we spend . Fact checking by Leyla Doss.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/8fffed2f-790d-411f-8109-7170bdb270fd/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=8fffed2f-790d-411f-8109-7170bdb270fd&feed=IFy3imsg&t=podcast&e=nx-s1-6069926&p=510325&d=569&size=9113248",
      "published": "2026-12-09T08:00:00.000Z",
-     "duration": 569
+     "duration": 569,
+     "apple": "https://podcasts.apple.com/us/podcast/would-you-let-an-ai-agent-read-your-emails-to-save-%2454/id1320118593?i=1000806458007&uo=4"
     },
     {
      "title": "Will Anthropic and OpenAI be able to build a moat?",
