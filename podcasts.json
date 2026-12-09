@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:42:47.387Z",
+ "updated": "2026-12-09T12:44:35.806Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,7 +14,8 @@
      "summary": "We meet Caecilia Chu, founder of one of Southeast Asia’s fastest-growing fintech companies, YouTrip.Growing up in a small public housing flat in Hong Kong, she…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps39gk.mp3",
      "published": "2026-12-08T21:30:00.000Z",
-     "duration": 1048
+     "duration": 1048,
+     "apple": "https://podcasts.apple.com/us/podcast/founders-caecilia-chu-on-200-rejections-and-building/id261786876?i=1000806452062&uo=4"
     },
     {
      "title": "Follow the money: Why do real Christmas trees cost so much this year?",
@@ -67,6 +68,13 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "Would you let an AI agent read your emails to save $54?",
+     "summary": "From price matching to privacy risks, AI agents are changing how we spend . Fact checking by Leyla Doss.",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/8fffed2f-790d-411f-8109-7170bdb270fd/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=8fffed2f-790d-411f-8109-7170bdb270fd&feed=IFy3imsg&t=podcast&e=nx-s1-6069926&p=510325&d=569&size=9113248",
+     "published": "2026-12-09T08:00:00.000Z",
+     "duration": 569
+    },
+    {
      "title": "Will Anthropic and OpenAI be able to build a moat?",
      "summary": "AI companies are racing to become the default option for all your artificial intelligence needs.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/aa555475-0c8e-45a9-862c-078f3bbb0102/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=aa555475-0c8e-45a9-862c-078f3bbb0102&feed=IFy3imsg&t=podcast&e=nx-s1-6068274&p=510325&d=543&size=8703669",
@@ -105,14 +113,6 @@
      "published": "2026-12-02T08:00:00.000Z",
      "duration": 541,
      "apple": "https://podcasts.apple.com/us/podcast/the-spite-acquisition-that-launched-warren-buffett-encore/id1320118593?i=1000805171625&uo=4"
-    },
-    {
-     "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
-     "summary": "It’s time for another Indicator Quiz! On today’s quiz, we’re testing an econ teacher who moonlights as a DJ.",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/4d9f4b27-d336-46b9-83ac-ca3551abd33f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=4d9f4b27-d336-46b9-83ac-ca3551abd33f&feed=IFy3imsg&t=podcast&e=nx-s1-6059392&p=510325&d=599&size=9598916",
-     "published": "2026-12-01T08:00:00.000Z",
-     "duration": 599,
-     "apple": "https://podcasts.apple.com/us/podcast/data-center-backlash-gta-vi-and-an-econ-teacher-from-jersey/id1320118593?i=1000804951374&uo=4"
     }
    ]
   }

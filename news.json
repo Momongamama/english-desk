@@ -1,13 +1,29 @@
 {
- "updated": "2026-12-09T05:58:21.877Z",
+ "updated": "2026-12-09T12:44:33.879Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-   "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+   "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+   "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "published": "2026-12-09T07:34:38.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "published": "2026-12-09T09:49:37.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+   "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
    "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
    "published": "2026-12-09T00:00:11.000Z",
    "source": "BBC",
@@ -22,10 +38,10 @@
    "section": "business"
   },
   {
-   "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "published": "2026-12-09T01:52:49.000Z",
+   "title": "A resurgence for the soap that grows on trees",
+   "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
+   "published": "2026-12-09T00:00:08.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -33,89 +49,81 @@
    "title": "Ferrari boss says controversial EV was launched in wrong colour",
    "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
    "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-   "published": "2026-12-09T04:23:48.000Z",
+   "published": "2026-12-09T09:57:07.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-   "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
-   "published": "2026-12-08T13:37:16.000Z",
+   "title": "TikTok first company to be fined under Australia's social media ban",
+   "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
+   "published": "2026-12-09T11:01:36.000Z",
    "source": "BBC",
-   "section": "business"
+   "section": "tech"
+  },
+  {
+   "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+   "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+   "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo",
+   "published": "2026-12-09T10:44:41.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
-   "published": "2026-12-08T23:21:10.000Z",
+   "published": "2026-12-09T06:45:37.000Z",
    "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+   "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
    "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
-   "published": "2026-12-09T02:45:21.000Z",
+   "published": "2026-12-09T06:25:30.000Z",
    "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "A resurgence for the soap that grows on trees",
-   "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
-   "published": "2026-12-09T00:00:08.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-   "published": "2026-12-08T17:47:05.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-   "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
-   "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo",
-   "published": "2026-12-08T17:14:28.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-   "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
-   "published": "2026-12-08T16:42:33.000Z",
+   "title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+   "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "published": "2026-12-09T12:34:33.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Far right takes power in German state for first time since World War Two",
-   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-   "published": "2026-12-08T16:56:50.000Z",
+   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+   "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+   "published": "2026-12-09T10:33:42.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-   "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
-   "published": "2026-12-08T19:15:56.000Z",
+   "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
+   "published": "2026-12-09T10:23:58.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-   "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
-   "published": "2026-12-08T17:18:43.000Z",
+   "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+   "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
+   "published": "2026-12-09T05:54:58.000Z",
    "source": "BBC",
    "section": "world"
+  },
+  {
+   "title": "Thousands 'sleep out' in solidarity with homeless this year",
+   "summary": "This year marks the 15th in which people sleep outside to raise money and awareness for efforts to reduce homelessness. But this year has also brought a rise in efforts to criminalize homelessness.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
+   "published": "2026-12-09T10:00:00.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
@@ -158,12 +166,12 @@
    "section": "business"
   },
   {
-   "title": "Tesla and SpaceX call off a merger — at least for now",
-   "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-   "published": "2026-12-07T15:38:23.000Z",
+   "title": "The best games of 2026, picked by NPR's staff",
+   "summary": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+   "published": "2026-12-09T10:00:00.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
@@ -174,12 +182,44 @@
    "section": "tech"
   },
   {
-   "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
-   "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-   "published": "2026-12-07T10:00:00.000Z",
+   "title": "Tesla and SpaceX call off a merger — at least for now",
+   "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+   "published": "2026-12-07T15:38:23.000Z",
    "source": "NPR",
    "section": "tech"
+  },
+  {
+   "title": "Syrians celebrate the anniversary of the fall of a dictator",
+   "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+   "published": "2026-12-09T10:00:00.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+   "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+   "published": "2026-12-09T08:40:12.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+   "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+   "published": "2026-12-09T06:49:16.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+   "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+   "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+   "published": "2026-12-09T12:10:33.000Z",
+   "source": "NPR",
+   "section": "world"
   },
   {
    "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
@@ -190,42 +230,10 @@
    "section": "world"
   },
   {
-   "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-   "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-   "published": "2026-12-08T20:34:56.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-   "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
-   "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-   "published": "2026-12-08T13:59:29.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
    "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
    "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
    "published": "2026-12-08T23:15:44.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "A far-right party will lead a German state for the first time since the Nazi era",
-   "summary": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt.",
-   "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-   "published": "2026-12-08T12:29:28.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-   "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
-   "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-   "published": "2026-12-08T11:57:52.000Z",
    "source": "NPR",
    "section": "world"
   }
