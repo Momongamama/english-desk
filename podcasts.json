@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:40:16.263Z",
+ "updated": "2026-12-10T09:51:27.863Z",
  "shows": [
   {
    "id": "business-daily",
@@ -68,6 +68,14 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "How GTA VI could fix the gender gap",
+     "summary": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason.",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/0406f248-5cf2-4b57-a22b-1bc40e43322f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=0406f248-5cf2-4b57-a22b-1bc40e43322f&feed=IFy3imsg&t=podcast&e=nx-s1-6070960&p=510325&d=569&size=9106143",
+     "published": "2026-12-10T08:00:00.000Z",
+     "duration": 569,
+     "apple": "https://podcasts.apple.com/us/podcast/how-gta-vi-could-fix-the-gender-gap/id1320118593?i=1000806649934&uo=4"
+    },
+    {
      "title": "Would you let an AI agent read your emails to save $54?",
      "summary": "From price matching to privacy risks, AI agents are changing how we spend . Fact checking by Leyla Doss.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/8fffed2f-790d-411f-8109-7170bdb270fd/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=8fffed2f-790d-411f-8109-7170bdb270fd&feed=IFy3imsg&t=podcast&e=nx-s1-6069926&p=510325&d=569&size=9113248",
@@ -106,14 +114,6 @@
      "published": "2026-12-03T08:00:01.000Z",
      "duration": 590,
      "apple": "https://podcasts.apple.com/us/podcast/canada-wants-the-old-america-back/id1320118593?i=1000804940062&uo=4"
-    },
-    {
-     "title": "The spite acquisition that launched Warren Buffett (encore)",
-     "summary": "Legendary investor Warren Buffett died Tuesday at the age of 96. Buffett led his company, Berkshire Hathaway, for six decades.",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6060852&p=510325&d=541&size=8666888",
-     "published": "2026-12-02T08:00:00.000Z",
-     "duration": 541,
-     "apple": "https://podcasts.apple.com/us/podcast/the-spite-acquisition-that-launched-warren-buffett-encore/id1320118593?i=1000805171625&uo=4"
     }
    ]
   }
