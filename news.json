@@ -1,10 +1,34 @@
 {
- "updated": "2026-12-12T11:18:23.516Z",
+ "updated": "2026-12-13T09:12:57.833Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
+  {
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+   "published": "2026-12-13T06:01:25.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+   "published": "2026-12-13T00:27:57.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "How to keep your parcels safe from thieves ahead of Christmas",
+   "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
+   "published": "2026-12-13T01:30:35.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
   {
    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
@@ -26,30 +50,6 @@
    "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
    "published": "2026-12-11T10:07:51.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-   "published": "2026-12-11T13:47:05.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
-   "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-   "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
-   "published": "2026-12-11T00:01:36.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Why packaging is becoming collectable",
-   "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-   "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
-   "published": "2026-12-11T00:02:31.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -86,50 +86,66 @@
    "section": "tech"
   },
   {
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-   "published": "2026-12-12T06:02:14.000Z",
+   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+   "published": "2026-12-13T00:13:23.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-   "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
-   "published": "2026-12-12T07:42:08.000Z",
+   "title": "Escaped tiger recaptured alive in India after a week on loose",
+   "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+   "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+   "published": "2026-12-13T02:25:54.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-   "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
-   "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
-   "published": "2026-12-12T00:32:35.000Z",
+   "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+   "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o",
+   "published": "2026-12-13T00:33:20.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-   "published": "2026-12-12T01:25:30.000Z",
+   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
+   "published": "2026-12-12T19:36:43.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-   "published": "2026-12-12T03:54:14.000Z",
+   "title": "500 applications and no luck: A top student's battle to find a job in China",
+   "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+   "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
+   "published": "2026-12-12T22:59:55.000Z",
    "source": "BBC",
    "section": "world"
+  },
+  {
+   "title": "Data centers are eyesores. Better design could help more than just their looks",
+   "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+   "published": "2026-12-12T12:00:00.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
    "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
    "published": "2026-12-11T22:58:14.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "How poetry can help you when you have a beauty emergency",
+   "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+   "published": "2026-12-12T22:35:43.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -158,20 +174,20 @@
    "section": "business"
   },
   {
-   "title": "Will this law lower your electricity bill?",
-   "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-   "published": "2026-12-11T12:00:00.000Z",
+   "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern",
+   "summary": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
+   "published": "2026-12-12T22:33:44.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "Can the lessons of 1929 help us avert another economic crisis?",
-   "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
-   "published": "2026-12-11T10:00:00.000Z",
+   "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+   "summary": "Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+   "published": "2026-12-12T12:40:39.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "Australia's social media ban shows modest effects",
@@ -182,12 +198,12 @@
    "section": "tech"
   },
   {
-   "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-   "summary": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-   "published": "2026-12-10T20:19:00.000Z",
+   "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+   "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+   "published": "2026-12-12T14:05:15.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
   },
   {
    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
@@ -198,42 +214,34 @@
    "section": "world"
   },
   {
-   "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-   "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+   "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+   "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
    "published": "2026-12-12T09:18:01.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-   "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-   "published": "2026-12-11T22:05:31.000Z",
+   "title": "New law bans Japanese princess from becoming empress, prompting protests",
+   "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+   "published": "2026-12-13T09:07:25.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-   "summary": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
-   "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-   "published": "2026-12-11T18:26:52.000Z",
+   "title": "Massive explosion rips through Serbian sky early Saturday morning",
+   "summary": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+   "published": "2026-12-12T23:15:10.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Indonesia elects new vice president as authorities probe alleged plot",
-   "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
-   "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-   "published": "2026-12-11T13:55:39.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-   "summary": "Israel approved a new government, but Netanyahu has vowed to take it down.",
-   "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-   "published": "2026-12-11T12:14:30.000Z",
+   "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+   "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were…",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+   "published": "2026-12-12T22:35:46.000Z",
    "source": "NPR",
    "section": "world"
   }
