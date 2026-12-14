@@ -1,15 +1,31 @@
 {
- "updated": "2026-12-13T09:12:57.833Z",
+ "updated": "2026-12-14T09:36:03.013Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Palace warning over Andrew bankers' North Korea links",
-   "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-   "published": "2026-12-13T06:01:25.000Z",
+   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+   "published": "2026-12-14T08:45:52.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+   "published": "2026-12-14T04:45:19.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Should I ask my family to pay towards Christmas dinner?",
+   "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
+   "published": "2026-12-14T00:01:45.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -22,12 +38,20 @@
    "section": "business"
   },
   {
-   "title": "How to keep your parcels safe from thieves ahead of Christmas",
-   "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-   "published": "2026-12-13T01:30:35.000Z",
+   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+   "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+   "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko",
+   "published": "2026-12-13T00:03:30.000Z",
    "source": "BBC",
    "section": "business"
+  },
+  {
+   "title": "Should India's bank customers be worried about their money?",
+   "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+   "published": "2026-12-13T23:34:11.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -35,109 +59,61 @@
    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
    "published": "2026-12-12T11:14:55.000Z",
    "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
-   "published": "2026-12-11T21:49:15.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "UK economy stalls in October but overall growth robust",
-   "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-   "published": "2026-12-11T10:07:51.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-   "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-   "published": "2026-12-11T20:56:01.000Z",
-   "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-   "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
-   "published": "2026-12-11T16:21:44.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-   "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-   "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-   "published": "2026-12-11T16:02:35.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-   "published": "2026-12-11T13:53:36.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-   "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
-   "published": "2026-12-13T00:13:23.000Z",
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+   "published": "2026-12-14T05:33:36.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Escaped tiger recaptured alive in India after a week on loose",
-   "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-   "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
-   "published": "2026-12-13T02:25:54.000Z",
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+   "published": "2026-12-14T09:15:49.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-   "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-   "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o",
-   "published": "2026-12-13T00:33:20.000Z",
+   "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+   "published": "2026-12-14T06:38:01.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-   "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
-   "published": "2026-12-12T19:36:43.000Z",
+   "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+   "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro",
+   "published": "2026-12-13T18:45:13.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "500 applications and no luck: A top student's battle to find a job in China",
-   "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
-   "published": "2026-12-12T22:59:55.000Z",
+   "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+   "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+   "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno",
+   "published": "2026-12-13T19:02:42.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Data centers are eyesores. Better design could help more than just their looks",
-   "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
-   "published": "2026-12-12T12:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
+   "title": "Race to find survivors as dozens feared trapped in India coal mine",
+   "summary": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+   "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
+   "published": "2026-12-14T06:57:45.000Z",
+   "source": "BBC",
+   "section": "world"
   },
   {
-   "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-   "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-   "published": "2026-12-11T22:58:14.000Z",
+   "title": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
+   "summary": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
+   "published": "2026-12-13T12:15:47.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -150,28 +126,28 @@
    "section": "business"
   },
   {
-   "title": "How insurance quietly reshapes our homes",
-   "summary": "As insurance companies face bigger and bigger financial disaster risks, they're trying to reduce risk by pushing for innovation. It's how insurance becomes a force for a more affordable world.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes",
-   "published": "2026-12-11T22:05:06.000Z",
+   "title": "Data centers are eyesores. Better design could help more than just their looks",
+   "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+   "published": "2026-12-12T12:00:00.000Z",
    "source": "NPR",
    "section": "business"
   },
   {
-   "title": "Millions of Americans locked out of their retirement accounts",
-   "summary": "Millions of Americans have been locked out of their retirement accounts for nine days. The company Principal is being criticized for the lack of transparency.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
-   "published": "2026-12-11T21:56:06.000Z",
+   "title": "Director of National Employment Law Project discusses hacking in several states",
+   "summary": "NPR's Michel Martin speaks with Michele Evermore of the National Employment Law Project about cyberattacks that disrupted unemployment, payroll and health insurance exchanges in several states.",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states",
+   "published": "2026-12-14T09:22:35.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "Can Jensen Huang survive as Nvidia CEO?",
-   "summary": "Embattled CEO Jensen Huang is increasingly becoming a liability for chipmaker Nvidia, and is drawing the political spotlight to the company.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
-   "published": "2026-12-11T20:51:38.000Z",
+   "title": "AI agents are inventing their own languages. Should humans worry?",
+   "summary": "A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about \"neuralese.\"",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
+   "published": "2026-12-13T12:15:49.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern",
@@ -190,58 +166,50 @@
    "section": "tech"
   },
   {
-   "title": "Australia's social media ban shows modest effects",
-   "summary": "Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
-   "published": "2026-12-11T09:39:15.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-   "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-   "published": "2026-12-12T14:05:15.000Z",
+   "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+   "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+   "published": "2026-12-14T06:46:24.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-   "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel.",
-   "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-   "published": "2026-12-12T10:00:00.000Z",
+   "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+   "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+   "published": "2026-12-13T22:28:54.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-   "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
-   "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-   "published": "2026-12-12T09:18:01.000Z",
+   "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+   "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+   "published": "2026-12-13T12:45:12.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "New law bans Japanese princess from becoming empress, prompting protests",
-   "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-   "published": "2026-12-13T09:07:25.000Z",
+   "title": "Palestinian human rights lawyer discusses Israel's new government",
+   "summary": "Leila Fadel speaks with Palestinian human rights attorney Diana Butto about the new Israeli government, the role of the Arab parties and its plans for Gaza.",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6074590/palestinian-human-rights-lawyer-discusses-israels-new-government",
+   "published": "2026-12-14T09:08:12.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Massive explosion rips through Serbian sky early Saturday morning",
-   "summary": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-   "published": "2026-12-12T23:15:10.000Z",
+   "title": "Trump to meet Israel's Prime Minister Gadi Eisenkot",
+   "summary": "Israeli Prime Minister Gadi Eisenkot will travel to Mar-a-Lago next week to meet with President Trump.",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot",
+   "published": "2026-12-14T09:07:14.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
-   "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were…",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
-   "published": "2026-12-12T22:35:46.000Z",
+   "title": "Former chief economist on key issues at the G20 summit",
+   "summary": "NPR's Michel Martin speaks to Heidi Crebo-Rediker of the Council on Foreign Relations about the G20 economic summit that President Trump hosts this week at his Miami golf course.",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6073173/former-chief-economist-on-key-issues-at-the-g20-summit",
+   "published": "2026-12-14T09:04:32.000Z",
    "source": "NPR",
    "section": "world"
   }

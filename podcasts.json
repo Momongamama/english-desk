@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:27:30.919Z",
+ "updated": "2026-12-14T09:36:05.226Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,8 +14,7 @@
      "summary": "As the United States tightens restrictions on exports of advanced AI chips, China is backing robotics, drone taxis and other high-tech industries in a bid to…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pssj3b.mp3",
      "published": "2026-12-13T21:30:00.000Z",
-     "duration": 1192,
-     "apple": "https://podcasts.apple.com/us/podcast/can-china-win-the-ai-race-without-advanced-chips/id261786876?i=1000807314464&uo=4"
+     "duration": 1192
     },
     {
      "title": "Taking stock: US interest rates rise and what has Australia's social media ban meant for businesses?",
@@ -30,8 +29,7 @@
      "summary": "After a year of major outages and cyberattacks, Rahul Tandon and Michelle Fleury speak to cyber-security expert Kevin Mandia about whether AI could make future…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psdsvf.mp3",
      "published": "2026-12-09T23:13:00.000Z",
-     "duration": 1514,
-     "apple": "https://podcasts.apple.com/us/podcast/power-players-are-we-losing-the-war-against-cybercrime/id261786876?i=1000806658368&uo=4"
+     "duration": 1514
     },
     {
      "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
@@ -67,6 +65,13 @@
    "cors": true,
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
+    {
+     "title": "Does it cost more to be buried next to grandma?",
+     "summary": "You’ve sent in your questions about the economy, and now we have answers. Today on the show, how does pricing work in cemeteries?",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/65650f76-5243-4621-8e6a-6aa212444bf1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=65650f76-5243-4621-8e6a-6aa212444bf1&feed=IFy3imsg&t=podcast&e=nx-s1-6075930&p=510325&d=487&size=7800439",
+     "published": "2026-12-14T08:00:04.000Z",
+     "duration": 487
+    },
     {
      "title": "Less red tape for the grid, no more TikTok for the kids, and a crazy eBay bid",
      "summary": "This week’s indicators: Why a permitting bill could lower energy costs, Australia’s social media ban for kids, and GameStop’s bizarre $100 million eBay…",
@@ -106,14 +111,6 @@
      "published": "2026-12-07T08:00:00.000Z",
      "duration": 536,
      "apple": "https://podcasts.apple.com/us/podcast/what-the-cvs-breakup-tells-us-about-the-state-of-healthcare/id1320118593?i=1000805512728&uo=4"
-    },
-    {
-     "title": "Is America’s creative class shrinking?",
-     "summary": "Is the creative class in the U.S. shrinking? It’s not easy to find out.",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/f5eb4857-4c25-4dc6-8e06-036b7f25bde1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=f5eb4857-4c25-4dc6-8e06-036b7f25bde1&feed=IFy3imsg&t=podcast&e=nx-s1-6064856&p=510325&d=537&size=8601687",
-     "published": "2026-12-04T15:48:34.000Z",
-     "duration": 537,
-     "apple": "https://podcasts.apple.com/us/podcast/is-americas-creative-class-shrinking/id1320118593?i=1000805725167&uo=4"
     }
    ]
   }
