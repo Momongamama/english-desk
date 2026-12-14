@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:04:09.353Z",
+ "updated": "2026-12-14T04:27:30.919Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,7 +14,8 @@
      "summary": "As the United States tightens restrictions on exports of advanced AI chips, China is backing robotics, drone taxis and other high-tech industries in a bid to…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pssj3b.mp3",
      "published": "2026-12-13T21:30:00.000Z",
-     "duration": 1192
+     "duration": 1192,
+     "apple": "https://podcasts.apple.com/us/podcast/can-china-win-the-ai-race-without-advanced-chips/id261786876?i=1000807314464&uo=4"
     },
     {
      "title": "Taking stock: US interest rates rise and what has Australia's social media ban meant for businesses?",
@@ -29,7 +30,8 @@
      "summary": "After a year of major outages and cyberattacks, Rahul Tandon and Michelle Fleury speak to cyber-security expert Kevin Mandia about whether AI could make future…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psdsvf.mp3",
      "published": "2026-12-09T23:13:00.000Z",
-     "duration": 1514
+     "duration": 1514,
+     "apple": "https://podcasts.apple.com/us/podcast/power-players-are-we-losing-the-war-against-cybercrime/id261786876?i=1000806658368&uo=4"
     },
     {
      "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
