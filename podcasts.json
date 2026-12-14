@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:18:25.696Z",
+ "updated": "2026-12-14T00:04:09.353Z",
  "shows": [
   {
    "id": "business-daily",
@@ -10,6 +10,13 @@
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
     {
+     "title": "Can China win the AI race without advanced chips?",
+     "summary": "As the United States tightens restrictions on exports of advanced AI chips, China is backing robotics, drone taxis and other high-tech industries in a bid to…",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pssj3b.mp3",
+     "published": "2026-12-13T21:30:00.000Z",
+     "duration": 1192
+    },
+    {
      "title": "Taking stock: US interest rates rise and what has Australia's social media ban meant for businesses?",
      "summary": "The US Federal Reserve hikes interest rates to over 4% despite Donald Trump's complaints, and as Australia's social media ban marks its one-year anniversary,…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psk8ty.mp3",
@@ -18,12 +25,11 @@
      "apple": "https://podcasts.apple.com/us/podcast/taking-stock-us-interest-rates-rise-and-what-has/id261786876?i=1000806869307&uo=4"
     },
     {
-     "title": "Power players: Will AI lead to more hacks?",
+     "title": "Power players: Are we losing the war against cybercrime?",
      "summary": "After a year of major outages and cyberattacks, Rahul Tandon and Michelle Fleury speak to cyber-security expert Kevin Mandia about whether AI could make future…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psdsvf.mp3",
      "published": "2026-12-09T23:13:00.000Z",
-     "duration": 1514,
-     "apple": "https://podcasts.apple.com/us/podcast/power-players-will-ai-lead-to-more-hacks/id261786876?i=1000806658368&uo=4"
+     "duration": 1514
     },
     {
      "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
@@ -48,14 +54,6 @@
      "published": "2026-12-06T21:30:00.000Z",
      "duration": 1049,
      "apple": "https://podcasts.apple.com/us/podcast/the-cult-of-the-tech-founder/id261786876?i=1000806133106&uo=4"
-    },
-    {
-     "title": "Taking Stock: Jensen Huang in the Senate and remembering Warren Buffett",
-     "summary": "Jensen Huang, the embattled boss of US chip designer Nvidia, testifies before senators about what he knows about the smuggling of highly sensitive Nvidia…",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prc0x1.mp3",
-     "published": "2026-12-03T19:50:00.000Z",
-     "duration": 1560,
-     "apple": "https://podcasts.apple.com/us/podcast/taking-stock-jensen-huang-in-the-senate-and/id261786876?i=1000805538951&uo=4"
     }
    ]
   },
