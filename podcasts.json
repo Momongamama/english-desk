@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:37:21.619Z",
+ "updated": "2026-12-15T05:34:38.145Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,14 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Follow the Money: the gift cards we don’t spend",
+     "summary": "Billions of dollars are tied up in gift cards around the world. But who gets to keep the money that goes unspent?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt619d.mp3",
+     "published": "2026-12-14T21:30:00.000Z",
+     "duration": 1349,
+     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-gift-cards-we-dont-spend/id261786876?i=1000807512641&uo=4"
+    },
     {
      "title": "Can China win the AI race without advanced chips?",
      "summary": "As the United States tightens restrictions on exports of advanced AI chips, China is backing robotics, drone taxis and other high-tech industries in a bid to…",
@@ -34,28 +42,20 @@
      "apple": "https://podcasts.apple.com/us/podcast/power-players-are-we-losing-the-war-against-cybercrime/id261786876?i=1000806658368&uo=4"
     },
     {
-     "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
+     "title": "Founders: How Caecilia Chu built YouTrip after 200 rejections",
      "summary": "We meet Caecilia Chu, founder of one of Southeast Asia’s fastest-growing fintech companies, YouTrip.Growing up in a small public housing flat in Hong Kong, she…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps39gk.mp3",
      "published": "2026-12-08T21:30:00.000Z",
      "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/founders-caecilia-chu-on-200-rejections-and-building/id261786876?i=1000806452062&uo=4"
+     "apple": "https://podcasts.apple.com/us/podcast/founders-how-caecilia-chu-built-youtrip-after-200-rejections/id261786876?i=1000806452062&uo=4"
     },
     {
-     "title": "Follow the money: Why do real Christmas trees cost so much this year?",
+     "title": "Follow the Money: Why are real Christmas trees so expensive?",
      "summary": "Most of Europe's Nordmann firs begin with a seed picked by hand from the top of a forty-metre tree in Georgia, around 15 years before reaching your living…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prxxxs.mp3",
      "published": "2026-12-07T21:30:00.000Z",
      "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-why-do-real-christmas-trees-cost-so/id261786876?i=1000806255094&uo=4"
-    },
-    {
-     "title": "The cult of the tech founder",
-     "summary": "Jensen Huang is in charge at Nvidia again after intervention from President Trump and a boardroom climbdown.",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prwkv8.mp3",
-     "published": "2026-12-06T21:30:00.000Z",
-     "duration": 1049,
-     "apple": "https://podcasts.apple.com/us/podcast/the-cult-of-the-tech-founder/id261786876?i=1000806133106&uo=4"
+     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-why-are-real-christmas-trees-so-expensive/id261786876?i=1000806255094&uo=4"
     }
    ]
   },
