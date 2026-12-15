@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:34:38.145Z",
+ "updated": "2026-12-15T10:53:47.003Z",
  "shows": [
   {
    "id": "business-daily",
@@ -10,12 +10,12 @@
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
     {
-     "title": "Follow the Money: the gift cards we don’t spend",
+     "title": "Follow the money: The gift cards we do not spend",
      "summary": "Billions of dollars are tied up in gift cards around the world. But who gets to keep the money that goes unspent?",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt619d.mp3",
      "published": "2026-12-14T21:30:00.000Z",
      "duration": 1349,
-     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-gift-cards-we-dont-spend/id261786876?i=1000807512641&uo=4"
+     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-gift-cards-we-do-not-spend/id261786876?i=1000807512641&uo=4"
     },
     {
      "title": "Can China win the AI race without advanced chips?",
@@ -68,6 +68,14 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "Just how strong is Russia’s economy?",
+     "summary": "Nearly five years after its full-scale invasion of Ukraine, Russia appears undeterred.",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d7354e0f-d1ae-4071-96f2-fd5915036b56/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d7354e0f-d1ae-4071-96f2-fd5915036b56&feed=IFy3imsg&t=podcast&e=nx-s1-6078553&p=510325&d=503&size=8063355",
+     "published": "2026-12-15T08:00:00.000Z",
+     "duration": 503,
+     "apple": "https://podcasts.apple.com/us/podcast/just-how-strong-is-russias-economy/id1320118593?i=1000807518802&uo=4"
+    },
+    {
      "title": "Does it cost more to be buried next to grandma?",
      "summary": "You’ve sent in your questions about the economy, and now we have answers. Today on the show, how does pricing work in cemeteries?",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/65650f76-5243-4621-8e6a-6aa212444bf1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=65650f76-5243-4621-8e6a-6aa212444bf1&feed=IFy3imsg&t=podcast&e=nx-s1-6075930&p=510325&d=487&size=7800439",
@@ -106,14 +114,6 @@
      "published": "2026-12-08T08:00:00.000Z",
      "duration": 543,
      "apple": "https://podcasts.apple.com/us/podcast/will-anthropic-and-openai-be-able-to-build-a-moat/id1320118593?i=1000806241454&uo=4"
-    },
-    {
-     "title": "What the CVS breakup tells us about the state of healthcare",
-     "summary": "CVS spent billions turning itself into a healthcare empire. They didn’t just want pharmacies, they wanted every piece of the puzzle: insurance, clinics,…",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d571532d-cf9e-44d1-a254-4aecf46a8aea/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d571532d-cf9e-44d1-a254-4aecf46a8aea&feed=IFy3imsg&t=podcast&e=nx-s1-6063632&p=510325&d=536&size=8586202",
-     "published": "2026-12-07T08:00:00.000Z",
-     "duration": 536,
-     "apple": "https://podcasts.apple.com/us/podcast/what-the-cvs-breakup-tells-us-about-the-state-of-healthcare/id1320118593?i=1000805512728&uo=4"
     }
    ]
   }
