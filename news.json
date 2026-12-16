@@ -1,63 +1,79 @@
 {
- "updated": "2026-12-15T15:33:17.540Z",
+ "updated": "2026-12-16T09:33:18.786Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-   "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
-   "published": "2026-12-15T13:07:23.000Z",
+   "title": "Tesco plans grocery deliveries by drone",
+   "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+   "published": "2026-12-16T07:44:32.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "published": "2026-12-15T13:58:14.000Z",
+   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+   "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo",
+   "published": "2026-12-16T03:00:46.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-   "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-   "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
-   "published": "2026-12-15T15:14:24.000Z",
+   "title": "Government to propose £150 fee on all households to fund BBC",
+   "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
+   "published": "2026-12-16T09:09:25.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-   "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo",
-   "published": "2026-12-15T13:46:54.000Z",
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "published": "2026-12-16T05:55:59.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "UK electric vehicle sales target to be cut by government",
-   "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
-   "published": "2026-12-15T13:31:51.000Z",
+   "title": "Will the Nvidia scandal help rival chip makers?",
+   "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+   "published": "2026-12-15T00:03:13.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "published": "2026-12-15T15:06:25.000Z",
+   "title": "UK inflation rate remains at 3.6%",
+   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+   "published": "2026-12-16T09:11:30.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Dangerous AI incident could be weeks away, warns PM",
-   "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
-   "published": "2026-12-15T13:21:46.000Z",
+   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+   "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+   "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
+   "published": "2026-12-16T07:42:40.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+   "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+   "published": "2026-12-16T06:21:05.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+   "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+   "published": "2026-12-15T18:02:43.000Z",
    "source": "BBC",
    "section": "tech"
   },
@@ -70,82 +86,66 @@
    "section": "tech"
   },
   {
-   "title": "Will the Nvidia scandal help rival chip makers?",
-   "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
-   "published": "2026-12-15T00:03:13.000Z",
+   "title": "Dangerous AI incident could be weeks away, warns PM",
+   "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
+   "published": "2026-12-15T13:21:46.000Z",
    "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "UK must build more data centres to support AI, says ex-PM Blair",
-   "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-   "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo",
-   "published": "2026-12-14T15:57:56.000Z",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "published": "2026-12-16T05:53:15.000Z",
    "source": "BBC",
-   "section": "tech"
+   "section": "world"
   },
   {
-   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-   "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-   "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-   "published": "2026-12-14T12:53:07.000Z",
+   "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo",
+   "published": "2026-12-16T00:23:55.000Z",
    "source": "BBC",
-   "section": "tech"
+   "section": "world"
   },
   {
-   "title": "Anthropic boss says 'we don't know how' AI models work",
-   "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-   "published": "2026-12-14T04:45:19.000Z",
+   "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+   "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+   "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
+   "published": "2026-12-16T04:54:22.000Z",
    "source": "BBC",
-   "section": "tech"
+   "section": "world"
   },
   {
    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
    "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-   "published": "2026-12-15T15:28:02.000Z",
+   "published": "2026-12-15T21:32:38.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Oklahoma town reels after police force quits following violent traffic stop",
-   "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o",
-   "published": "2026-12-15T11:00:17.000Z",
+   "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+   "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+   "published": "2026-12-15T17:02:38.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Three people injured after planes clip tails at JFK airport in New York",
-   "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
-   "published": "2026-12-15T12:51:18.000Z",
-   "source": "BBC",
-   "section": "world"
+   "title": "BBC lawyers to question Trump under oath next month in defamation case",
+   "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "published": "2026-12-15T22:37:17.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-   "published": "2026-12-15T10:24:52.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-   "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
-   "published": "2026-12-15T08:47:52.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-   "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-   "published": "2026-12-15T11:30:00.000Z",
+   "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+   "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+   "published": "2026-12-16T09:07:57.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -198,6 +198,54 @@
    "section": "tech"
   },
   {
+   "title": "AI agents are inventing their own languages. Should humans worry?",
+   "summary": "A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about \"neuralese.\"",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
+   "published": "2026-12-13T12:15:49.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
+   "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern",
+   "summary": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
+   "published": "2026-12-12T22:33:44.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
+   "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+   "summary": "Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+   "published": "2026-12-12T12:40:39.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
+   "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+   "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+   "published": "2026-12-16T06:48:18.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+   "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+   "published": "2026-12-15T19:10:20.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Takeaways from the Trump-hosted G20 summit",
+   "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+   "published": "2026-12-15T17:01:00.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
    "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
    "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
    "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
@@ -206,34 +254,10 @@
    "section": "world"
   },
   {
-   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-   "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "published": "2026-12-15T10:16:20.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-   "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-   "published": "2026-12-15T09:30:15.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
-   "summary": "Thousands of people are lured into Southeast Asia's scam compounds through fake job offers.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
-   "published": "2026-12-15T08:21:29.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-   "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics.",
-   "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-   "published": "2026-12-15T12:31:01.000Z",
+   "title": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
+   "summary": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
+   "published": "2026-12-16T09:14:32.000Z",
    "source": "NPR",
    "section": "world"
   }
