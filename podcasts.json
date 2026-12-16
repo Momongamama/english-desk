@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:49:37.162Z",
+ "updated": "2026-12-16T10:18:17.447Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,7 +14,8 @@
      "summary": "Sidra Qasim grew up in a small town in Pakistan, where she was expected to marry young and follow a traditional path.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptf41x.mp3",
      "published": "2026-12-15T21:30:00.000Z",
-     "duration": 1352
+     "duration": 1352,
+     "apple": "https://podcasts.apple.com/us/podcast/founders-from-small-town-pakistan-to-a-multi/id261786876?i=1000807721233&uo=4"
     },
     {
      "title": "Follow the money: The gift cards we do not spend",
@@ -71,7 +72,8 @@
      "summary": "It’s been a tumultuous month for Nvidia. In an embarrassing public hearing, Jensen Huang said the company would hire a Chief Compliance Officer.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56e91e9e-950d-4f58-9fc0-a7a316df18b9/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56e91e9e-950d-4f58-9fc0-a7a316df18b9&feed=IFy3imsg&t=podcast&e=nx-s1-6080255&p=510325&d=565&size=9042633",
      "published": "2026-12-16T08:00:00.000Z",
-     "duration": 565
+     "duration": 565,
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-hires-a-corporate-babysitter/id1320118593?i=1000807727116&uo=4"
     },
     {
      "title": "Just how strong is Russia’s economy?",
