@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:06:03.413Z",
+ "updated": "2026-12-16T21:49:55.452Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,13 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Power Players: Can Steph Curry's $400m sneaker deal take Li-Ning global?",
+     "summary": "Could Li-Ning be the biggest sports brand you've never heard of?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptmzks.mp3",
+     "published": "2026-12-16T21:30:00.000Z",
+     "duration": 1493
+    },
     {
      "title": "Founders: From small-town Pakistan to a multi-million-dollar footwear company",
      "summary": "Sidra Qasim grew up in a small town in Pakistan, where she was expected to marry young and follow a traditional path.",
@@ -48,14 +55,6 @@
      "published": "2026-12-09T23:13:00.000Z",
      "duration": 1514,
      "apple": "https://podcasts.apple.com/us/podcast/power-players-are-we-losing-the-war-against-cybercrime/id261786876?i=1000806658368&uo=4"
-    },
-    {
-     "title": "Founders: How Caecilia Chu built YouTrip after 200 rejections",
-     "summary": "We meet Caecilia Chu, founder of one of Southeast Asia’s fastest-growing fintech companies, YouTrip.Growing up in a small public housing flat in Hong Kong, she…",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps39gk.mp3",
-     "published": "2026-12-08T21:30:00.000Z",
-     "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/founders-how-caecilia-chu-built-youtrip-after-200-rejections/id261786876?i=1000806452062&uo=4"
     }
    ]
   },
