@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:15:39.401Z",
+ "updated": "2026-12-17T15:20:09.315Z",
  "shows": [
   {
    "id": "business-daily",
@@ -10,18 +10,20 @@
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
     {
-     "title": "Power Players: Can Steph Curry's $400m sneaker deal take Li-Ning global?",
+     "title": "Power players: Can Steph Curry's $400m sneaker deal take Li-Ning global?",
      "summary": "Could Li-Ning be the biggest sports brand you've never heard of?",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptntv1.mp3",
      "published": "2026-12-16T21:30:00.000Z",
-     "duration": 1504
+     "duration": 1504,
+     "apple": "https://podcasts.apple.com/us/podcast/power-players-can-steph-currys-%24400m-sneaker-deal-take/id261786876?i=1000807913214&uo=4"
     },
     {
      "title": "Founders: From small-town Pakistan to a multi-million-dollar footwear company",
      "summary": "Sidra Qasim grew up in a small town in Pakistan, where she was expected to marry young and follow a traditional path.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptf41x.mp3",
      "published": "2026-12-15T21:30:00.000Z",
-     "duration": 1352
+     "duration": 1352,
+     "apple": "https://podcasts.apple.com/us/podcast/founders-from-small-town-pakistan-to-a-multi/id261786876?i=1000807721233&uo=4"
     },
     {
      "title": "Follow the money: The gift cards we do not spend",
@@ -66,6 +68,13 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+     "summary": "The Indicator checks back in on Montana trying to get big money out of politics, small businesses and their promised tariff refunds, and if a shelved cartoon…",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/473665d6-3998-496c-a40f-5eca42ada1f0/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=473665d6-3998-496c-a40f-5eca42ada1f0&feed=IFy3imsg&t=podcast&e=nx-s1-6081750&p=510325&d=537&size=8597486",
+     "published": "2026-12-17T08:00:00.000Z",
+     "duration": 537
+    },
+    {
      "title": "Nvidia hires a corporate babysitter",
      "summary": "It’s been a tumultuous month for Nvidia. In an embarrassing public hearing, Jensen Huang said the company would hire a Chief Compliance Officer.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56e91e9e-950d-4f58-9fc0-a7a316df18b9/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56e91e9e-950d-4f58-9fc0-a7a316df18b9&feed=IFy3imsg&t=podcast&e=nx-s1-6080255&p=510325&d=565&size=9042633",
@@ -104,14 +113,6 @@
      "published": "2026-12-10T08:00:00.000Z",
      "duration": 569,
      "apple": "https://podcasts.apple.com/us/podcast/how-gta-vi-could-fix-the-gender-gap/id1320118593?i=1000806649934&uo=4"
-    },
-    {
-     "title": "Would you let an AI agent read your emails to save $54?",
-     "summary": "From price matching to privacy risks, AI agents are changing how we spend . Fact checking by Leyla Doss.",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/8fffed2f-790d-411f-8109-7170bdb270fd/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=8fffed2f-790d-411f-8109-7170bdb270fd&feed=IFy3imsg&t=podcast&e=nx-s1-6069926&p=510325&d=569&size=9113248",
-     "published": "2026-12-09T08:00:00.000Z",
-     "duration": 569,
-     "apple": "https://podcasts.apple.com/us/podcast/would-you-let-an-ai-agent-read-your-emails-to-save-%2454/id1320118593?i=1000806458007&uo=4"
     }
    ]
   }
