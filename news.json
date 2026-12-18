@@ -1,23 +1,31 @@
 {
- "updated": "2026-12-17T01:51:30.031Z",
+ "updated": "2026-12-18T00:52:25.497Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "Interest rate vote on knife-edge ahead of decision",
-   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-   "published": "2026-12-17T00:07:29.000Z",
+   "title": "Why some cyclists run red lights - and what could stop them",
+   "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
+   "published": "2026-12-18T00:01:55.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-   "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
-   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o",
-   "published": "2026-12-16T22:31:12.000Z",
+   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+   "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+   "published": "2026-12-17T20:47:12.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "published": "2026-12-17T23:22:33.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -25,119 +33,111 @@
    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
-   "published": "2026-12-17T00:10:30.000Z",
+   "published": "2026-12-17T12:02:26.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
-   "published": "2026-12-17T00:18:13.000Z",
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
+   "published": "2026-12-17T10:07:16.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
-   "published": "2026-12-16T21:15:58.000Z",
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "published": "2026-12-18T00:32:48.000Z",
    "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+   "published": "2026-12-18T00:02:50.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+   "published": "2026-12-17T14:03:48.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "England's esports team crowned champions of Europe",
+   "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+   "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
+   "published": "2026-12-17T13:05:17.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "published": "2026-12-17T23:57:19.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
+   "published": "2026-12-17T16:38:34.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "published": "2026-12-17T23:22:33.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Sicily to offer €500 a month to stop young people leaving",
+   "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
+   "published": "2026-12-17T15:54:00.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+   "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
+   "published": "2026-12-18T00:34:48.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+   "published": "2026-12-17T22:09:22.000Z",
+   "source": "NPR",
    "section": "business"
   },
   {
-   "title": "New BBC licence fee plan for every household set out by culture secretary",
-   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
-   "published": "2026-12-16T21:27:42.000Z",
-   "source": "BBC",
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "published": "2026-12-17T18:25:13.000Z",
+   "source": "NPR",
    "section": "business"
   },
   {
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-   "published": "2026-12-17T01:19:32.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "published": "2026-12-16T14:30:12.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Meta launches changes for teens in US following $18bn settlement",
-   "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-   "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
-   "published": "2026-12-16T13:31:55.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-   "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-   "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
-   "published": "2026-12-16T07:42:40.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-   "published": "2026-12-17T01:00:52.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-   "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
-   "published": "2026-12-17T00:59:09.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-   "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
-   "published": "2026-12-16T16:02:12.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-   "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-   "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
-   "published": "2026-12-17T00:30:57.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-   "published": "2026-12-16T14:22:58.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-   "published": "2026-12-16T21:50:42.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-   "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-   "published": "2026-12-16T18:37:36.000Z",
+   "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+   "summary": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor…",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+   "published": "2026-12-17T10:00:00.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -150,6 +150,14 @@
    "section": "business"
   },
   {
+   "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+   "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+   "published": "2026-12-16T18:37:36.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
    "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
    "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
@@ -158,74 +166,50 @@
    "section": "business"
   },
   {
-   "title": "BBC lawyers to question Trump under oath next month in defamation case",
-   "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-   "published": "2026-12-15T22:37:17.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-   "summary": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-   "published": "2026-12-15T10:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-   "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-   "published": "2026-12-16T22:01:42.000Z",
+   "title": "EU fines TikTok $2 billion for 'addictive' design",
+   "summary": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
+   "published": "2026-12-17T23:24:30.000Z",
    "source": "NPR",
    "section": "tech"
   },
   {
-   "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-   "summary": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-   "published": "2026-12-16T13:00:03.000Z",
+   "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
+   "summary": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
+   "published": "2026-12-17T22:31:50.000Z",
    "source": "NPR",
    "section": "tech"
   },
   {
-   "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
-   "summary": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
-   "published": "2026-12-16T23:19:17.000Z",
+   "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+   "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+   "published": "2026-12-17T09:26:44.000Z",
    "source": "NPR",
    "section": "tech"
   },
   {
-   "title": "A round-up of this week's not-so-serious tech stories",
-   "summary": "This week on Machine Gods — the newest podcast from NPR — hosts Kevin Roose and Casey Newton unpack some not-so-serious tech stories that fell through the cracks.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories",
-   "published": "2026-12-16T22:54:00.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-   "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-   "published": "2026-12-15T11:11:00.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-   "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
-   "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-   "published": "2026-12-16T20:51:51.000Z",
+   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+   "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+   "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+   "published": "2026-12-17T12:13:24.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-   "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-   "published": "2026-12-16T13:58:16.000Z",
+   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+   "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and…",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+   "published": "2026-12-17T10:22:33.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Is Cuba next? Trump ramps up pressure on Havana",
+   "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+   "published": "2026-12-17T09:21:11.000Z",
    "source": "NPR",
    "section": "world"
   },
@@ -234,30 +218,6 @@
    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
    "published": "2026-12-16T23:35:16.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-   "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
-   "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-   "published": "2026-12-16T12:21:39.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-   "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-   "published": "2026-12-16T06:48:18.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-   "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-   "published": "2026-12-15T19:10:20.000Z",
    "source": "NPR",
    "section": "world"
   }
