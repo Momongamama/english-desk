@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:52:28.553Z",
+ "updated": "2026-12-18T15:15:43.140Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,8 +14,7 @@
      "summary": "US commerce secretary Howard Lutnick is grilled by senators for over three hours and seeks to deflect blame away from himself for the smuggling of…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptw8vy.mp3",
      "published": "2026-12-17T21:35:00.000Z",
-     "duration": 1438,
-     "apple": "https://podcasts.apple.com/us/podcast/taking-stock-lutnick-grilled-in-senate-over-chip-exports/id261786876?i=1000808108660&uo=4"
+     "duration": 1438
     },
     {
      "title": "Power players: Can Steph Curry's $400m sneaker deal take Li-Ning global?",
@@ -68,6 +67,14 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "Holiday spending, Dunesday, and Trump Media goes nuclear",
+     "summary": "On Indicators of the week we recap our favorite numbers from the news! Today, we discuss Trump Media’s merger with a nuclear fusion company, a troubling…",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/fc3c6ab1-b9ad-4954-8cda-64b8abb043c3/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=fc3c6ab1-b9ad-4954-8cda-64b8abb043c3&feed=IFy3imsg&t=podcast&e=nx-s1-6083959&p=510325&d=523&size=8370555",
+     "published": "2026-12-18T08:00:00.000Z",
+     "duration": 523,
+     "apple": "https://podcasts.apple.com/us/podcast/holiday-spending-dunesday-and-trump-media-goes-nuclear/id1320118593?i=1000808090338&uo=4"
+    },
+    {
      "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
      "summary": "The Indicator checks back in on Montana trying to get big money out of politics, small businesses and their promised tariff refunds, and if a shelved cartoon…",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/473665d6-3998-496c-a40f-5eca42ada1f0/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=473665d6-3998-496c-a40f-5eca42ada1f0&feed=IFy3imsg&t=podcast&e=nx-s1-6081750&p=510325&d=537&size=8597486",
@@ -106,14 +113,6 @@
      "published": "2026-12-11T08:00:00.000Z",
      "duration": 533,
      "apple": "https://podcasts.apple.com/us/podcast/less-red-tape-for-the-grid-no-more-tiktok-for-the/id1320118593?i=1000806922658&uo=4"
-    },
-    {
-     "title": "How GTA VI could fix the gender gap",
-     "summary": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason.",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/0406f248-5cf2-4b57-a22b-1bc40e43322f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=0406f248-5cf2-4b57-a22b-1bc40e43322f&feed=IFy3imsg&t=podcast&e=nx-s1-6070960&p=510325&d=569&size=9106143",
-     "published": "2026-12-10T08:00:00.000Z",
-     "duration": 569,
-     "apple": "https://podcasts.apple.com/us/podcast/how-gta-vi-could-fix-the-gender-gap/id1320118593?i=1000806649934&uo=4"
     }
    ]
   }
