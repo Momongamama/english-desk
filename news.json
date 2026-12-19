@@ -1,26 +1,10 @@
 {
- "updated": "2026-12-19T00:46:20.293Z",
+ "updated": "2026-12-19T23:56:39.201Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
-  {
-   "title": "Why some cyclists run red lights - and what could stop them",
-   "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
-   "published": "2026-12-18T00:01:55.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "published": "2026-12-18T16:25:48.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
   {
    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
@@ -34,6 +18,22 @@
    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
    "published": "2026-12-18T10:28:56.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Why some cyclists run red lights - and what could stop them",
+   "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
+   "published": "2026-12-18T00:01:55.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "published": "2026-12-18T16:25:48.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -52,6 +52,14 @@
    "published": "2026-12-18T00:02:50.000Z",
    "source": "BBC",
    "section": "business"
+  },
+  {
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+   "published": "2026-12-19T23:05:29.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -86,52 +94,60 @@
    "section": "tech"
   },
   {
-   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-   "published": "2026-12-18T23:54:54.000Z",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+   "published": "2026-12-19T17:22:40.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-   "published": "2026-12-18T21:45:15.000Z",
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+   "published": "2026-12-19T15:59:59.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
-   "published": "2026-12-18T19:55:02.000Z",
+   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+   "published": "2026-12-19T12:37:58.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-   "published": "2026-12-19T00:33:50.000Z",
+   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+   "published": "2026-12-19T20:38:17.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Justin Timberlake tells documentary he was abused as a toddler",
-   "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o",
-   "published": "2026-12-18T12:49:23.000Z",
+   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+   "published": "2026-12-19T13:01:23.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "US man who faced nine execution dates told by judge he can walk free from court",
-   "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
-   "published": "2026-12-18T14:43:54.000Z",
-   "source": "BBC",
-   "section": "world"
+   "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+   "summary": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
+   "published": "2026-12-19T12:37:30.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
+   "summary": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
+   "published": "2026-12-19T12:37:28.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
@@ -150,28 +166,12 @@
    "section": "business"
   },
   {
-   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-   "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-   "published": "2026-12-17T22:09:22.000Z",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "published": "2026-12-19T10:00:00.000Z",
    "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-   "published": "2026-12-17T18:25:13.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-   "summary": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor…",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-   "published": "2026-12-17T10:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
@@ -190,26 +190,18 @@
    "section": "tech"
   },
   {
-   "title": "EU fines TikTok $2 billion for 'addictive' design",
-   "summary": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
-   "published": "2026-12-17T23:24:30.000Z",
+   "title": "As in-laws take their property, these widows have no time to mourn",
+   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+   "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+   "published": "2026-12-19T11:58:09.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
   },
   {
-   "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
-   "summary": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
-   "published": "2026-12-17T22:31:50.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
-   "summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-   "published": "2026-12-18T11:00:00.000Z",
+   "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+   "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+   "published": "2026-12-19T22:27:10.000Z",
    "source": "NPR",
    "section": "world"
   },
@@ -222,7 +214,15 @@
    "section": "world"
   },
   {
-   "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+   "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+   "summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+   "published": "2026-12-18T11:00:00.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Data centers are booming in Brazil. A climate fight is brewing",
    "summary": "Brazil is a hot spot for U.S. tech companies building data centers.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
    "published": "2026-12-18T10:00:00.000Z",
@@ -234,14 +234,6 @@
    "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
    "published": "2026-12-18T09:11:00.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-   "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-   "published": "2026-12-18T09:06:24.000Z",
    "source": "NPR",
    "section": "world"
   }
