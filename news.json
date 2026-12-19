@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:52:25.497Z",
+ "updated": "2026-12-19T00:46:20.293Z",
  "sources": [
   "BBC",
   "NPR"
@@ -14,44 +14,36 @@
    "section": "business"
   },
   {
-   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-   "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-   "published": "2026-12-17T20:47:12.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "published": "2026-12-17T23:22:33.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
-   "published": "2026-12-17T12:02:26.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "A company has been hacked and my data has been stolen - what should I do?",
-   "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
-   "published": "2026-12-17T10:07:16.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "published": "2026-12-18T00:32:48.000Z",
+   "published": "2026-12-18T16:25:48.000Z",
    "source": "BBC",
-   "section": "tech"
+   "section": "business"
+  },
+  {
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+   "published": "2026-12-18T12:20:42.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+   "published": "2026-12-18T10:28:56.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+   "published": "2026-12-18T08:12:12.000Z",
+   "source": "BBC",
+   "section": "business"
   },
   {
    "title": "Amazon versus Walmart – the race for faster delivery",
@@ -59,63 +51,103 @@
    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
    "published": "2026-12-18T00:02:50.000Z",
    "source": "BBC",
-   "section": "tech"
+   "section": "business"
   },
   {
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-   "published": "2026-12-17T14:03:48.000Z",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+   "published": "2026-12-18T18:08:57.000Z",
    "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "England's esports team crowned champions of Europe",
-   "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-   "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
-   "published": "2026-12-17T13:05:17.000Z",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+   "published": "2026-12-18T15:20:54.000Z",
    "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "published": "2026-12-17T23:57:19.000Z",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "published": "2026-12-18T07:06:04.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+   "published": "2026-12-18T02:13:28.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+   "published": "2026-12-18T23:54:54.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-   "published": "2026-12-17T16:38:34.000Z",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+   "published": "2026-12-18T21:45:15.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "published": "2026-12-17T23:22:33.000Z",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+   "published": "2026-12-18T19:55:02.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Sicily to offer €500 a month to stop young people leaving",
-   "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
-   "published": "2026-12-17T15:54:00.000Z",
+   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+   "published": "2026-12-19T00:33:50.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-   "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-   "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
-   "published": "2026-12-18T00:34:48.000Z",
+   "title": "Justin Timberlake tells documentary he was abused as a toddler",
+   "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o",
+   "published": "2026-12-18T12:49:23.000Z",
    "source": "BBC",
    "section": "world"
+  },
+  {
+   "title": "US man who faced nine execution dates told by judge he can walk free from court",
+   "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
+   "published": "2026-12-18T14:43:54.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+   "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+   "published": "2026-12-18T15:52:14.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "How does parental leave affect consumption habits?",
+   "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+   "published": "2026-12-18T12:00:00.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
@@ -142,28 +174,20 @@
    "section": "business"
   },
   {
-   "title": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
-   "summary": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
-   "published": "2026-12-16T22:50:52.000Z",
+   "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+   "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+   "published": "2026-12-18T14:01:47.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-   "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-   "published": "2026-12-16T18:37:36.000Z",
+   "title": "Schools are rethinking use of technology in schools, limiting screen time",
+   "summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
+   "published": "2026-12-18T09:08:18.000Z",
    "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-   "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-   "published": "2026-12-16T11:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "EU fines TikTok $2 billion for 'addictive' design",
@@ -182,42 +206,42 @@
    "section": "tech"
   },
   {
-   "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-   "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-   "published": "2026-12-17T09:26:44.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-   "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
-   "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-   "published": "2026-12-17T12:13:24.000Z",
+   "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+   "summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+   "published": "2026-12-18T11:00:00.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-   "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and…",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-   "published": "2026-12-17T10:22:33.000Z",
+   "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+   "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+   "published": "2026-12-18T23:51:57.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Is Cuba next? Trump ramps up pressure on Havana",
-   "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
-   "published": "2026-12-17T09:21:11.000Z",
+   "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+   "summary": "Brazil is a hot spot for U.S. tech companies building data centers.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+   "published": "2026-12-18T10:00:00.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-   "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-   "published": "2026-12-16T23:35:16.000Z",
+   "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+   "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+   "published": "2026-12-18T09:11:00.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+   "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+   "published": "2026-12-18T09:06:24.000Z",
    "source": "NPR",
    "section": "world"
   }
