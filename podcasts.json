@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:56:41.541Z",
+ "updated": "2026-12-20T00:54:15.553Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,14 +14,16 @@
      "summary": "US commerce secretary Howard Lutnick is grilled by senators for over three hours and seeks to deflect blame away from himself for the smuggling of…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptw8vy.mp3",
      "published": "2026-12-17T21:35:00.000Z",
-     "duration": 1438
+     "duration": 1438,
+     "apple": "https://podcasts.apple.com/us/podcast/taking-stock-lutnicks-china-chip-crisis-indias-big/id261786876?i=1000808108660&uo=4"
     },
     {
      "title": "Power players - From Beijing to the NBA: Can Steph Curry Take China’s Li-Ning Global?",
      "summary": "Could Li-Ning be the biggest sports brand you've never heard of?",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptntv1.mp3",
      "published": "2026-12-16T21:30:00.000Z",
-     "duration": 1504
+     "duration": 1504,
+     "apple": "https://podcasts.apple.com/us/podcast/power-players-from-beijing-to-the-nba-can-steph-curry/id261786876?i=1000807913214&uo=4"
     },
     {
      "title": "Founders: From small-town Pakistan to a multi-million-dollar footwear company",
@@ -70,7 +72,8 @@
      "summary": "In this extended interview, Mike Schur — co-creator of Parks and Recreation and Brooklyn-Nine-Nine — calls half-hour comedies \"a casualty of our streaming…",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/b8c6b898-da60-4407-a532-db183f1d1751/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=b8c6b898-da60-4407-a532-db183f1d1751&feed=IFy3imsg&t=podcast&e=nx-s1-6078544&p=510325&d=2600&size=41627106",
      "published": "2026-12-19T20:00:00.000Z",
-     "duration": 2600
+     "duration": 2600,
+     "apple": "https://podcasts.apple.com/us/podcast/mike-schur-on-the-economics-of-tv-comedy/id1320118593?i=1000807717527&uo=4"
     },
     {
      "title": "Holiday spending, Dunesday, and Trump Media goes nuclear",
