@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:34:15.892Z",
+ "updated": "2026-12-21T01:13:59.944Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,7 +14,8 @@
      "summary": "Like savers around the world trying to protect their money from inflation, nearly half a million Turkish citizens invested in funds promoted by banks and the…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv1r78.mp3",
      "published": "2026-12-20T21:30:00.000Z",
-     "duration": 1067
+     "duration": 1067,
+     "apple": "https://podcasts.apple.com/us/podcast/what-happened-to-turkeys-4-000-returns/id261786876?i=1000808565371&uo=4"
     },
     {
      "title": "Taking stock: Lutnick’s China Chip Crisis & India’s Big Trade Play",
