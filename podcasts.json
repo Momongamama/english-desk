@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:09:41.403Z",
+ "updated": "2026-12-21T21:43:20.136Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,13 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Follow the Money: Perfume - what are you really paying for?",
+     "summary": "A bottle of designer perfume can cost $105 this Christmas. By our estimates, only about a dollar of that pays for the scent itself. So who gets the rest?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvgn05.mp3",
+     "published": "2026-12-21T21:30:00.000Z",
+     "duration": 1049
+    },
     {
      "title": "What happened to Turkey's 4,000% returns?",
      "summary": "Like savers around the world trying to protect their money from inflation, nearly half a million Turkish citizens invested in funds promoted by banks and the…",
@@ -48,14 +55,6 @@
      "published": "2026-12-14T21:30:00.000Z",
      "duration": 1349,
      "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-gift-cards-we-do-not-spend/id261786876?i=1000807512641&uo=4"
-    },
-    {
-     "title": "Can China win the AI race without advanced chips?",
-     "summary": "As the United States tightens restrictions on exports of advanced AI chips, China is backing robotics, drone taxis and other high-tech industries in a bid to…",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pssj3b.mp3",
-     "published": "2026-12-13T21:30:00.000Z",
-     "duration": 1192,
-     "apple": "https://podcasts.apple.com/us/podcast/can-china-win-the-ai-race-without-advanced-chips/id261786876?i=1000807314464&uo=4"
     }
    ]
   },
