@@ -1,10 +1,34 @@
 {
- "updated": "2026-12-21T07:14:47.255Z",
+ "updated": "2026-12-22T02:47:03.122Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "published": "2026-12-22T01:35:15.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+   "published": "2026-12-22T01:59:48.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
+   "published": "2026-12-22T00:01:13.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
   {
    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
@@ -14,138 +38,82 @@
    "section": "business"
   },
   {
-   "title": "'Dunesday' helps smash US box office record with $465m weekend",
-   "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
-   "published": "2026-12-20T20:05:13.000Z",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+   "published": "2026-12-21T20:46:23.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
-   "published": "2026-12-20T00:40:33.000Z",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+   "published": "2026-12-21T22:46:57.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-   "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
-   "published": "2026-12-20T09:37:08.000Z",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "published": "2026-12-21T15:54:41.000Z",
    "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+   "published": "2026-12-21T18:35:49.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+   "published": "2026-12-21T17:59:27.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+   "published": "2026-12-21T22:44:35.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+   "published": "2026-12-21T18:58:37.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Greenland's PM says plan made in case he was seized by US",
+   "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+   "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
+   "published": "2026-12-21T16:47:35.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+   "published": "2026-12-21T10:00:00.000Z",
+   "source": "NPR",
    "section": "business"
   },
   {
-   "title": "We're optimistic about the new Spanish government",
-   "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
-   "published": "2026-12-21T00:27:51.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Hundreds given free meals at Christmas event",
-   "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
-   "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
-   "published": "2026-12-21T05:49:49.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-   "published": "2026-12-19T23:05:29.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "007 will return - James Bond game sequel revealed to be in the works",
-   "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
-   "published": "2026-12-18T18:08:57.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "published": "2026-12-18T16:25:48.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
-   "published": "2026-12-18T15:20:54.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-   "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "published": "2026-12-18T07:06:04.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-   "published": "2026-12-21T06:32:34.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-   "published": "2026-12-21T03:20:39.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-   "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-   "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
-   "published": "2026-12-21T02:48:47.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-   "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
-   "published": "2026-12-20T21:06:14.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-   "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-   "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
-   "published": "2026-12-21T02:10:32.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-   "published": "2026-12-21T00:12:22.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "What to know about Trump Accounts — and their $1,000 gift",
-   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-   "published": "2026-12-20T10:00:00.000Z",
+   "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
+   "summary": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
+   "published": "2026-12-22T00:05:31.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -158,28 +126,28 @@
    "section": "business"
   },
   {
-   "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-   "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-   "published": "2026-12-20T00:38:41.000Z",
+   "title": "What to know about Trump Accounts — and their $1,000 gift",
+   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "published": "2026-12-20T10:00:00.000Z",
    "source": "NPR",
    "section": "business"
   },
   {
-   "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
-   "summary": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
-   "published": "2026-12-19T12:37:30.000Z",
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+   "published": "2026-12-21T22:29:58.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
-   "summary": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
-   "published": "2026-12-19T12:37:28.000Z",
+   "title": "Doomsday prepping is having a mainstream moment. Here's why",
+   "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+   "published": "2026-12-21T10:00:00.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
@@ -190,44 +158,28 @@
    "section": "tech"
   },
   {
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "published": "2026-12-19T10:00:00.000Z",
+   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+   "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+   "published": "2026-12-21T12:00:25.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
   },
   {
-   "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-   "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-   "published": "2026-12-18T14:01:47.000Z",
+   "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+   "summary": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+   "published": "2026-12-21T09:51:22.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
   },
   {
-   "title": "Schools are rethinking use of technology in schools, limiting screen time",
-   "summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
-   "published": "2026-12-18T09:08:18.000Z",
+   "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+   "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+   "published": "2026-12-20T22:28:46.000Z",
    "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "EU fines TikTok $2 billion for 'addictive' design",
-   "summary": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
-   "published": "2026-12-17T23:24:30.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
-   "summary": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
-   "published": "2026-12-17T22:31:50.000Z",
-   "source": "NPR",
-   "section": "tech"
+   "section": "world"
   },
   {
    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
@@ -246,34 +198,10 @@
    "section": "world"
   },
   {
-   "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-   "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-   "published": "2026-12-20T22:28:46.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
    "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this…",
    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
    "published": "2026-12-20T06:27:11.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
-   "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-   "published": "2026-12-19T22:27:10.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "As in-laws take their property, these widows have no time to mourn",
-   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-   "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-   "published": "2026-12-19T11:58:09.000Z",
    "source": "NPR",
    "section": "world"
   }
