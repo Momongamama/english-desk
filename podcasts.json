@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:30:28.733Z",
+ "updated": "2026-12-22T16:06:23.989Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,15 +14,16 @@
      "summary": "A bottle of designer perfume can cost $105 this Christmas. By our estimates, only about a dollar of that pays for the scent itself. So who gets the rest?",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvgn05.mp3",
      "published": "2026-12-21T21:30:00.000Z",
-     "duration": 1049
+     "duration": 1049,
+     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-perfume-what-are-you-really-paying-for/id261786876?i=1000808744505&uo=4"
     },
     {
-     "title": "What happened to Turkey's 4,000% returns?",
-     "summary": "Like savers around the world trying to protect their money from inflation, nearly half a million Turkish citizens invested in funds promoted by banks and the…",
+     "title": "Turkey's investment scandal: Where's the money?",
+     "summary": "Like savers around the world trying to protect their money from inflation, nearly half a million Turkish citizens invested in funds that banks encouraged them…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv1r78.mp3",
      "published": "2026-12-20T21:30:00.000Z",
      "duration": 1067,
-     "apple": "https://podcasts.apple.com/us/podcast/what-happened-to-turkeys-4-000-returns/id261786876?i=1000808565371&uo=4"
+     "apple": "https://podcasts.apple.com/us/podcast/turkeys-investment-scandal-wheres-the-money/id261786876?i=1000808565371&uo=4"
     },
     {
      "title": "Taking stock: Lutnick’s China Chip Crisis & India’s Big Trade Play",
@@ -67,6 +68,14 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "Is Cheesecake Factory the G.O.A.T. of restaurant chains?",
+     "summary": "Perhaps no business is having a swaggier year than The Cheesecake Factory.",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/024e5413-0029-4629-9cbd-c0c5e70c2ee7/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=024e5413-0029-4629-9cbd-c0c5e70c2ee7&feed=IFy3imsg&t=podcast&e=nx-s1-6085752&p=510325&d=535&size=8575753",
+     "published": "2026-12-22T08:00:00.000Z",
+     "duration": 535,
+     "apple": "https://podcasts.apple.com/us/podcast/is-cheesecake-factory-the-g-o-a-t-of-restaurant-chains/id1320118593?i=1000808317947&uo=4"
+    },
+    {
      "title": "Financial prepping in the era of tech outages",
      "summary": "These tech outages got you spooked? You’re not alone! So today on the show, we are doing some digital prepping, hearing from a listener, a mayor, and a past…",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/2bceacc4-3b02-46de-9fa0-c904eb190183/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=2bceacc4-3b02-46de-9fa0-c904eb190183&feed=IFy3imsg&t=podcast&e=nx-s1-6085623&p=510325&d=593&size=9504040",
@@ -105,14 +114,6 @@
      "published": "2026-12-16T08:00:00.000Z",
      "duration": 565,
      "apple": "https://podcasts.apple.com/us/podcast/nvidia-hires-a-corporate-babysitter/id1320118593?i=1000807727116&uo=4"
-    },
-    {
-     "title": "Just how strong is Russia’s economy?",
-     "summary": "Nearly five years after its full-scale invasion of Ukraine, Russia appears undeterred.",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d7354e0f-d1ae-4071-96f2-fd5915036b56/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d7354e0f-d1ae-4071-96f2-fd5915036b56&feed=IFy3imsg&t=podcast&e=nx-s1-6078553&p=510325&d=503&size=8063355",
-     "published": "2026-12-15T08:00:00.000Z",
-     "duration": 503,
-     "apple": "https://podcasts.apple.com/us/podcast/just-how-strong-is-russias-economy/id1320118593?i=1000807518802&uo=4"
     }
    ]
   }
