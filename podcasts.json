@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:06:23.989Z",
+ "updated": "2026-12-23T01:31:56.503Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,13 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Founders: Could AI companies become more powerful than governments?",
+     "summary": "Arthur Mensch, co-founder and CEO of French AI company Mistral AI, warns that a handful of technology giants could become more powerful than governments.",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvp2jx.mp3",
+     "published": "2026-12-22T21:30:00.000Z",
+     "duration": 1049
+    },
     {
      "title": "Follow the Money: Perfume - what are you really paying for?",
      "summary": "A bottle of designer perfume can cost $105 this Christmas. By our estimates, only about a dollar of that pays for the scent itself. So who gets the rest?",
@@ -48,14 +55,6 @@
      "published": "2026-12-15T21:30:00.000Z",
      "duration": 1352,
      "apple": "https://podcasts.apple.com/us/podcast/founders-from-small-town-pakistan-to-a-multi/id261786876?i=1000807721233&uo=4"
-    },
-    {
-     "title": "Follow the Money: The gift cards we do not spend",
-     "summary": "Billions of dollars are tied up in gift cards around the world. But who gets to keep the money that goes unspent?",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt619d.mp3",
-     "published": "2026-12-14T21:30:00.000Z",
-     "duration": 1349,
-     "apple": "https://podcasts.apple.com/us/podcast/follow-the-money-the-gift-cards-we-do-not-spend/id261786876?i=1000807512641&uo=4"
     }
    ]
   },

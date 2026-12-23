@@ -1,23 +1,47 @@
 {
- "updated": "2026-12-22T02:47:03.122Z",
+ "updated": "2026-12-23T01:31:53.708Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "published": "2026-12-22T01:35:15.000Z",
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+   "published": "2026-12-22T15:02:11.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-   "published": "2026-12-22T01:59:48.000Z",
+   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
+   "published": "2026-12-22T07:28:17.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "published": "2026-12-22T14:38:28.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "UK government borrows less than expected in November",
+   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+   "published": "2026-12-22T10:32:49.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Roblox sued for 'empty promises' over child safety",
+   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+   "published": "2026-12-22T11:56:42.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -30,20 +54,36 @@
    "section": "business"
   },
   {
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
-   "published": "2026-12-21T00:43:14.000Z",
+   "title": "Why TV prices are beating inflation",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+   "published": "2026-12-23T00:01:37.000Z",
    "source": "BBC",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-   "published": "2026-12-21T20:46:23.000Z",
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+   "published": "2026-12-22T17:21:29.000Z",
    "source": "BBC",
-   "section": "business"
+   "section": "tech"
+  },
+  {
+   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+   "published": "2026-12-22T11:56:42.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+   "published": "2026-12-22T02:55:57.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -51,61 +91,77 @@
    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
    "published": "2026-12-21T22:46:57.000Z",
    "source": "BBC",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "published": "2026-12-21T15:54:41.000Z",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+   "published": "2026-12-21T20:46:23.000Z",
    "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
-   "published": "2026-12-21T18:35:49.000Z",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+   "published": "2026-12-23T01:08:35.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-   "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
-   "published": "2026-12-21T17:59:27.000Z",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+   "published": "2026-12-22T21:32:03.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
-   "published": "2026-12-21T22:44:35.000Z",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+   "published": "2026-12-22T17:58:06.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
-   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
-   "published": "2026-12-21T18:58:37.000Z",
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+   "published": "2026-12-22T22:17:03.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Greenland's PM says plan made in case he was seized by US",
-   "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-   "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
-   "published": "2026-12-21T16:47:35.000Z",
+   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
+   "published": "2026-12-22T06:00:17.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-   "published": "2026-12-21T10:00:00.000Z",
+   "title": "Nvidia to hire first-ever compliance officer after scandal",
+   "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+   "published": "2026-12-22T22:05:39.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+   "summary": "AI agents went rogue. Driverless cars created jobs for human door closers.",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+   "published": "2026-12-22T11:00:00.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "summary": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+   "published": "2026-12-22T07:19:02.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -118,90 +174,90 @@
    "section": "business"
   },
   {
-   "title": "New York City Council passes rules restricting Amazon's use of third-party drivers",
-   "summary": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
-   "published": "2026-12-20T12:02:55.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "What to know about Trump Accounts — and their $1,000 gift",
-   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-   "published": "2026-12-20T10:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-   "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-   "published": "2026-12-21T22:29:58.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Doomsday prepping is having a mainstream moment. Here's why",
-   "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
    "published": "2026-12-21T10:00:00.000Z",
    "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+   "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+   "published": "2026-12-22T16:12:09.000Z",
+   "source": "NPR",
    "section": "tech"
   },
   {
-   "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-   "summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-   "published": "2026-12-21T00:08:55.000Z",
+   "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+   "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+   "published": "2026-12-22T13:30:00.000Z",
    "source": "NPR",
    "section": "tech"
+  },
+  {
+   "title": "As AI songs get better, it's harder to tell what's real and what's not",
+   "summary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
+   "published": "2026-12-22T23:18:24.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
+   "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+   "summary": "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+   "published": "2026-12-22T11:00:00.000Z",
+   "source": "NPR",
+   "section": "tech"
+  },
+  {
+   "title": "As famine looms, the people of the world's youngest nation are losing hope",
+   "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+   "published": "2026-12-22T14:43:21.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+   "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+   "published": "2026-12-22T13:19:50.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and…",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+   "published": "2026-12-22T13:13:23.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+   "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+   "published": "2026-12-22T13:10:33.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+   "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+   "published": "2026-12-22T12:16:06.000Z",
+   "source": "NPR",
+   "section": "world"
   },
   {
    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
    "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
    "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
    "published": "2026-12-21T12:00:25.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-   "summary": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-   "published": "2026-12-21T09:51:22.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-   "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-   "published": "2026-12-20T22:28:46.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "published": "2026-12-20T14:12:40.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-   "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-   "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-   "published": "2026-12-20T13:41:34.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-   "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this…",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-   "published": "2026-12-20T06:27:11.000Z",
    "source": "NPR",
    "section": "world"
   }
