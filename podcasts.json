@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:31:56.503Z",
+ "updated": "2026-12-23T02:15:38.756Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,7 +14,8 @@
      "summary": "Arthur Mensch, co-founder and CEO of French AI company Mistral AI, warns that a handful of technology giants could become more powerful than governments.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvp2jx.mp3",
      "published": "2026-12-22T21:30:00.000Z",
-     "duration": 1049
+     "duration": 1049,
+     "apple": "https://podcasts.apple.com/us/podcast/founders-could-ai-companies-become-more-powerful-than/id261786876?i=1000808938195&uo=4"
     },
     {
      "title": "Follow the Money: Perfume - what are you really paying for?",
