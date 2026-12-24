@@ -1,10 +1,50 @@
 {
- "updated": "2026-12-23T01:31:53.708Z",
+ "updated": "2026-12-24T01:38:44.265Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
+  {
+   "title": "US and China agree to extend trade truce by six months",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "published": "2026-12-24T00:39:29.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+   "published": "2026-12-23T09:57:01.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "published": "2026-12-23T12:36:17.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+   "published": "2026-12-23T15:14:00.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+   "published": "2026-12-23T03:03:02.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
   {
    "title": "Festive 1p supermarket veg sale causes farmer fury",
    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
@@ -14,44 +54,12 @@
    "section": "business"
   },
   {
-   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
-   "published": "2026-12-22T07:28:17.000Z",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+   "published": "2026-12-23T23:54:02.000Z",
    "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "published": "2026-12-22T14:38:28.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "UK government borrows less than expected in November",
-   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-   "published": "2026-12-22T10:32:49.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Roblox sued for 'empty promises' over child safety",
-   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
-   "published": "2026-12-22T11:56:42.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
-   "published": "2026-12-22T00:01:13.000Z",
-   "source": "BBC",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "Why TV prices are beating inflation",
@@ -78,68 +86,52 @@
    "section": "tech"
   },
   {
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-   "published": "2026-12-22T02:55:57.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-   "published": "2026-12-21T22:46:57.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-   "published": "2026-12-21T20:46:23.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-   "published": "2026-12-23T01:08:35.000Z",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+   "published": "2026-12-23T23:35:36.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-   "published": "2026-12-22T21:32:03.000Z",
+   "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
+   "published": "2026-12-23T19:55:03.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Six members of Maradona's medical team guilty of contributing to his death",
-   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
-   "published": "2026-12-22T17:58:06.000Z",
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+   "published": "2026-12-23T16:02:19.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-   "published": "2026-12-22T22:17:03.000Z",
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+   "published": "2026-12-23T16:56:28.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-   "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
-   "published": "2026-12-22T06:00:17.000Z",
-   "source": "BBC",
-   "section": "world"
+   "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+   "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+   "published": "2026-12-23T09:40:59.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
+   "summary": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
+   "published": "2026-12-23T22:08:51.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "Nvidia to hire first-ever compliance officer after scandal",
@@ -166,20 +158,20 @@
    "section": "business"
   },
   {
-   "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
-   "summary": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
-   "published": "2026-12-22T00:05:31.000Z",
+   "title": "AI agents planned their 'wedding' — can we call them conscious?",
+   "summary": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+   "published": "2026-12-23T23:12:34.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-   "published": "2026-12-21T10:00:00.000Z",
+   "title": "As AI songs get better, it's harder to tell what's real and what's not",
+   "summary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
+   "published": "2026-12-22T23:18:24.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "OpenAI agents wrote poetry and organized a 'wedding'",
@@ -198,20 +190,36 @@
    "section": "tech"
   },
   {
-   "title": "As AI songs get better, it's harder to tell what's real and what's not",
-   "summary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
-   "published": "2026-12-22T23:18:24.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
    "title": "How 'compute' went from a verb to the tech industry's favorite noun",
    "summary": "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
    "published": "2026-12-22T11:00:00.000Z",
    "source": "NPR",
    "section": "tech"
+  },
+  {
+   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "published": "2026-12-23T06:11:14.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "published": "2026-12-23T12:14:37.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+   "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+   "published": "2026-12-23T09:41:29.000Z",
+   "source": "NPR",
+   "section": "world"
   },
   {
    "title": "As famine looms, the people of the world's youngest nation are losing hope",
@@ -226,38 +234,6 @@
    "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
    "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
    "published": "2026-12-22T13:19:50.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-   "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and…",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-   "published": "2026-12-22T13:13:23.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-   "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-   "published": "2026-12-22T13:10:33.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-   "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-   "published": "2026-12-22T12:16:06.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-   "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-   "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-   "published": "2026-12-21T12:00:25.000Z",
    "source": "NPR",
    "section": "world"
   }
