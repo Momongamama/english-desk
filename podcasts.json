@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:42:18.303Z",
+ "updated": "2026-12-24T15:53:13.287Z",
  "shows": [
   {
    "id": "business-daily",
@@ -10,12 +10,11 @@
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
     {
-     "title": "Power Players: The biggest business stories of 2026",
+     "title": "2026’s Wildest Power Players: SpaceX & Claude Go Public, Paramount & Netflix Shake Up Streaming & India’s Cockroach Revolt!",
      "summary": "Anthropic and SpaceX made two of the biggest stock market debuts in history.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvh8my.mp3",
      "published": "2026-12-23T21:30:00.000Z",
-     "duration": 1398,
-     "apple": "https://podcasts.apple.com/us/podcast/power-players-the-biggest-business-stories-of-2026/id261786876?i=1000809133039&uo=4"
+     "duration": 1398
     },
     {
      "title": "Founders: Could AI companies become more powerful than governments?",
@@ -68,6 +67,13 @@
    "apple": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593?uo=4",
    "episodes": [
     {
+     "title": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
+     "summary": "Rage. That’s what consumers are feeling right now. Just think about the modern consumer experience: hidden fees, ballooning customer support wait times…",
+     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/431434e4-6c1d-4b8b-98ba-5d9cdef0ac97/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=431434e4-6c1d-4b8b-98ba-5d9cdef0ac97&feed=IFy3imsg&t=podcast&e=nx-s1-6081630&p=510325&d=584&size=9360262",
+     "published": "2026-12-24T08:00:00.000Z",
+     "duration": 584
+    },
+    {
      "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
      "summary": "Help us pick the economic story that defined 2026! Was it sky high oil prices? An increasingly AI-centered stock market? Or the 10-Year Treasury yield?",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d9704d14-6c47-4261-99b7-64e45d1c0592/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d9704d14-6c47-4261-99b7-64e45d1c0592&feed=IFy3imsg&t=podcast&e=nx-s1-6081278&p=510325&d=491&size=7862735",
@@ -106,14 +112,6 @@
      "published": "2026-12-18T08:00:00.000Z",
      "duration": 523,
      "apple": "https://podcasts.apple.com/us/podcast/holiday-spending-dunesday-and-trump-media-goes-nuclear/id1320118593?i=1000808090338&uo=4"
-    },
-    {
-     "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
-     "summary": "The Indicator checks back in on Montana trying to get big money out of politics, small businesses and their promised tariff refunds, and if a shelved cartoon…",
-     "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/473665d6-3998-496c-a40f-5eca42ada1f0/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=473665d6-3998-496c-a40f-5eca42ada1f0&feed=IFy3imsg&t=podcast&e=nx-s1-6081750&p=510325&d=537&size=8597486",
-     "published": "2026-12-17T08:00:00.000Z",
-     "duration": 537,
-     "apple": "https://podcasts.apple.com/us/podcast/the-year-in-tariff-refunds-corporate-campaign-reform/id1320118593?i=1000807944279&uo=4"
     }
    ]
   }
