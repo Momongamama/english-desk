@@ -1,25 +1,65 @@
 {
- "updated": "2026-12-24T01:38:44.265Z",
+ "updated": "2026-12-25T01:30:20.980Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
-   "title": "US and China agree to extend trade truce by six months",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "published": "2026-12-24T00:39:29.000Z",
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+   "published": "2026-12-24T15:28:06.000Z",
    "source": "BBC",
    "section": "business"
   },
   {
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-   "published": "2026-12-23T09:57:01.000Z",
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+   "published": "2026-12-24T19:16:27.000Z",
    "source": "BBC",
    "section": "business"
+  },
+  {
+   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+   "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+   "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
+   "published": "2026-12-24T10:01:04.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+   "published": "2026-12-24T16:40:54.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "US and China agree to extend trade truce by six months",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "published": "2026-12-24T14:25:11.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Giant airship company goes into administration",
+   "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+   "published": "2026-12-24T13:34:28.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+   "published": "2026-12-24T12:52:12.000Z",
+   "source": "BBC",
+   "section": "tech"
   },
   {
    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -27,101 +67,69 @@
    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
    "published": "2026-12-23T12:36:17.000Z",
    "source": "BBC",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "Pet owners given more information on vet costs as reforms kick in",
-   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-   "published": "2026-12-23T15:14:00.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
-   "published": "2026-12-23T03:03:02.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
-   "published": "2026-12-22T15:02:11.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-   "published": "2026-12-23T23:54:02.000Z",
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+   "published": "2026-12-23T09:57:01.000Z",
    "source": "BBC",
    "section": "tech"
   },
   {
-   "title": "Why TV prices are beating inflation",
-   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
-   "published": "2026-12-23T00:01:37.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
-   "published": "2026-12-22T17:21:29.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
-   "published": "2026-12-22T11:56:42.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-   "published": "2026-12-23T23:35:36.000Z",
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "published": "2026-12-24T17:14:35.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-   "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
-   "published": "2026-12-23T19:55:03.000Z",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+   "published": "2026-12-24T20:56:02.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-   "published": "2026-12-23T16:02:19.000Z",
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+   "published": "2026-12-25T01:21:15.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
-   "published": "2026-12-23T16:56:28.000Z",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+   "published": "2026-12-24T15:31:12.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-   "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-   "published": "2026-12-23T09:40:59.000Z",
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+   "published": "2026-12-24T20:54:43.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Diesel falls below $5 a gallon for the first time in months",
+   "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+   "published": "2026-12-24T08:43:50.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
+   "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from…",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "published": "2026-12-24T06:33:05.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -134,28 +142,36 @@
    "section": "business"
   },
   {
-   "title": "Nvidia to hire first-ever compliance officer after scandal",
-   "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-   "published": "2026-12-22T22:05:39.000Z",
+   "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+   "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+   "published": "2026-12-23T09:40:59.000Z",
    "source": "NPR",
    "section": "business"
   },
   {
-   "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-   "summary": "AI agents went rogue. Driverless cars created jobs for human door closers.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-   "published": "2026-12-22T11:00:00.000Z",
+   "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+   "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+   "published": "2026-12-24T22:41:50.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
-   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-   "summary": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-   "published": "2026-12-22T07:19:02.000Z",
+   "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+   "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+   "published": "2026-12-24T10:00:00.000Z",
    "source": "NPR",
-   "section": "business"
+   "section": "tech"
+  },
+  {
+   "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+   "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
+   "published": "2026-12-24T09:47:59.000Z",
+   "source": "NPR",
+   "section": "tech"
   },
   {
    "title": "AI agents planned their 'wedding' — can we call them conscious?",
@@ -166,74 +182,50 @@
    "section": "tech"
   },
   {
-   "title": "As AI songs get better, it's harder to tell what's real and what's not",
-   "summary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
-   "published": "2026-12-22T23:18:24.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-   "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-   "published": "2026-12-22T16:12:09.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-   "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-   "published": "2026-12-22T13:30:00.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "How 'compute' went from a verb to the tech industry's favorite noun",
-   "summary": "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
-   "published": "2026-12-22T11:00:00.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "published": "2026-12-23T06:11:14.000Z",
+   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+   "published": "2026-12-24T21:27:24.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "published": "2026-12-23T12:14:37.000Z",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "published": "2026-12-24T14:40:34.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-   "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-   "published": "2026-12-23T09:41:29.000Z",
+   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "published": "2026-12-24T11:13:06.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "As famine looms, the people of the world's youngest nation are losing hope",
-   "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "published": "2026-12-22T14:43:21.000Z",
+   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+   "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "published": "2026-12-24T11:30:18.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-   "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-   "published": "2026-12-22T13:19:50.000Z",
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "published": "2026-12-24T10:00:00.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+   "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+   "published": "2026-12-24T09:46:32.000Z",
    "source": "NPR",
    "section": "world"
   }

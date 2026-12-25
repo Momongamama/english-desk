@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:34:51.217Z",
+ "updated": "2026-12-25T01:30:23.852Z",
  "shows": [
   {
    "id": "business-daily",
@@ -14,7 +14,8 @@
      "summary": "Anthropic and SpaceX made two of the biggest stock market debuts in history.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvh8my.mp3",
      "published": "2026-12-23T21:30:00.000Z",
-     "duration": 1398
+     "duration": 1398,
+     "apple": "https://podcasts.apple.com/us/podcast/2026s-power-players-space-x-lists-netflix-paramount/id261786876?i=1000809133039&uo=4"
     },
     {
      "title": "Founders: Could AI companies become more powerful than governments?",
@@ -71,7 +72,8 @@
      "summary": "Rage. That’s what consumers are feeling right now. Just think about the modern consumer experience: hidden fees, ballooning customer support wait times…",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/431434e4-6c1d-4b8b-98ba-5d9cdef0ac97/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=431434e4-6c1d-4b8b-98ba-5d9cdef0ac97&feed=IFy3imsg&t=podcast&e=nx-s1-6081630&p=510325&d=584&size=9360262",
      "published": "2026-12-24T08:00:00.000Z",
-     "duration": 584
+     "duration": 584,
+     "apple": "https://podcasts.apple.com/us/podcast/consumers-are-mad-as-hell-and-arent-going-to-take-it/id1320118593?i=1000808068749&uo=4"
     },
     {
      "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
