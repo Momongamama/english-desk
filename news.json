@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:58:16.826Z",
+ "updated": "2026-12-27T07:10:07.354Z",
  "sources": [
   "BBC",
   "NPR"
@@ -94,10 +94,26 @@
    "section": "tech"
   },
   {
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-   "published": "2026-12-27T00:38:41.000Z",
+   "published": "2026-12-27T06:48:17.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+   "published": "2026-12-27T00:40:13.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+   "published": "2026-12-27T02:07:06.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -110,18 +126,10 @@
    "section": "world"
   },
   {
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-   "published": "2026-12-26T16:48:08.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-   "published": "2026-12-26T19:03:59.000Z",
+   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+   "published": "2026-12-27T05:20:03.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -130,14 +138,6 @@
    "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
    "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
    "published": "2026-12-26T16:14:23.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-   "published": "2026-12-26T20:45:16.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -230,6 +230,14 @@
    "section": "tech"
   },
   {
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a…",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+   "published": "2026-12-27T04:25:20.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
    "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
@@ -266,14 +274,6 @@
    "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
    "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
    "published": "2026-12-26T12:38:11.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-   "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-   "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-   "published": "2026-12-25T12:21:37.000Z",
    "source": "NPR",
    "section": "world"
   }
