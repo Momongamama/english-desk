@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:44:05.464Z",
+ "updated": "2026-12-29T20:51:42.169Z",
  "shows": [
   {
    "id": "business-daily",
@@ -72,7 +72,8 @@
      "summary": "The night shift isn’t for everyone, but it often means a boost in pay and a foot in the door.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/915c66ea-cf18-407d-968e-18bcc03dadc1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=915c66ea-cf18-407d-968e-18bcc03dadc1&feed=IFy3imsg&t=podcast&e=nx-s1-6081541&p=510325&d=523&size=8378914",
      "published": "2026-12-29T08:00:00.000Z",
-     "duration": 523
+     "duration": 523,
+     "apple": "https://podcasts.apple.com/us/podcast/why-are-fewer-americans-working-the-night-shift-encore/id1320118593?i=1000807898086&uo=4"
     },
     {
      "title": "Why Pokémon cards are growing faster than your retirement account (Encore)",
