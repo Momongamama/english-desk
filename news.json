@@ -1,10 +1,26 @@
 {
- "updated": "2026-12-29T03:50:29.590Z",
+ "updated": "2026-12-30T02:01:28.705Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
+  {
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+   "published": "2026-12-29T16:18:28.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "published": "2026-12-30T01:21:01.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
   {
    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
@@ -30,26 +46,10 @@
    "section": "business"
   },
   {
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-   "published": "2026-12-27T19:16:26.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Historic Paris BHV department store closes after 170 years",
-   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
-   "published": "2026-12-27T16:09:39.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Record rush to court before no-fault evictions ended",
-   "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
-   "published": "2026-12-27T08:03:38.000Z",
+   "title": "Man who sofa surfed for two years calls for housing action",
+   "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko",
+   "published": "2026-12-29T07:10:17.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -62,44 +62,68 @@
    "section": "tech"
   },
   {
-   "title": "Indian courts have more than 50 million pending cases - can AI help?",
-   "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
-   "published": "2026-12-28T00:20:31.000Z",
-   "source": "BBC",
-   "section": "tech"
-  },
-  {
-   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
-   "published": "2026-12-29T00:02:30.000Z",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+   "published": "2026-12-30T01:21:28.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "published": "2026-12-29T02:58:07.000Z",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+   "published": "2026-12-29T23:46:29.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "How Canada is turning its cultural hits into a soft power play",
-   "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-   "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
-   "published": "2026-12-29T00:08:40.000Z",
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+   "published": "2026-12-29T17:54:00.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-   "published": "2026-12-27T23:05:52.000Z",
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+   "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+   "published": "2026-12-29T11:19:52.000Z",
    "source": "BBC",
    "section": "world"
+  },
+  {
+   "title": "US strike on Havana in maps and images",
+   "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+   "published": "2026-12-29T13:34:52.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+   "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+   "published": "2026-12-29T10:00:00.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "Why are there so many Yemeni coffeeshops popping up?",
+   "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
+   "published": "2026-12-29T21:44:59.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+   "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+   "published": "2026-12-29T10:00:00.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -142,58 +166,50 @@
    "section": "tech"
   },
   {
-   "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
-   "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
-   "published": "2026-12-24T09:47:59.000Z",
-   "source": "NPR",
-   "section": "tech"
-  },
-  {
-   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-   "published": "2026-12-28T23:12:47.000Z",
+   "title": "Life goes on in Havana the day after",
+   "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic…",
+   "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+   "published": "2026-12-29T21:41:24.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-   "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-   "published": "2026-12-28T19:34:09.000Z",
+   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+   "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+   "published": "2026-12-29T20:01:21.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-   "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-   "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-   "published": "2026-12-28T16:42:44.000Z",
+   "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+   "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+   "published": "2026-12-29T17:36:55.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-   "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-   "published": "2026-12-28T15:00:24.000Z",
+   "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+   "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+   "published": "2026-12-29T11:20:54.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
-   "summary": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
-   "published": "2026-12-29T00:44:56.000Z",
+   "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+   "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+   "published": "2026-12-29T10:00:00.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Cuba vows defiance after U.S. military strikes",
-   "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-   "published": "2026-12-28T21:59:07.000Z",
+   "title": "UN Condemns U.S. Strikes while Miami cheers",
+   "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+   "published": "2026-12-29T22:11:00.000Z",
    "source": "NPR",
    "section": "world"
   }
