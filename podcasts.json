@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:41:15.650Z",
+ "updated": "2026-12-31T20:36:01.627Z",
  "shows": [
   {
    "id": "business-daily",
@@ -72,7 +72,8 @@
      "summary": "There is a burgeoning effort across the U.S. to revive boardinghouses, aka single room occupancy units or SROs, as a solution to the housing crisis.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/20050a11-57bb-4d85-9ae3-b03edd7d89e8/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=20050a11-57bb-4d85-9ae3-b03edd7d89e8&feed=IFy3imsg&t=podcast&e=nx-s1-6084141&p=510325&d=601&size=9630263",
      "published": "2026-12-31T08:00:00.000Z",
-     "duration": 601
+     "duration": 601,
+     "apple": "https://podcasts.apple.com/us/podcast/why-boardinghouses-could-make-a-comeback/id1320118593?i=1000808101954&uo=4"
     },
     {
      "title": "Can you trust you're getting the same grocery prices as someone else? (Encore)",
