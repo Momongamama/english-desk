@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:48:41.483Z",
+ "updated": "2026-12-31T02:36:02.626Z",
  "shows": [
   {
    "id": "business-daily",
@@ -11,7 +11,7 @@
    "episodes": [
     {
      "title": "Can Cuba’s economy be saved?",
-     "summary": "After US military strikes on Havana brought renewed attention to Cuba's economic crisis, we hear from workers about daily life amid rolling blackouts, fuel…",
+     "summary": "After US military strikes on Havana brought renewed attention to Cuba's economic crisis, we hear from people about daily life amid rolling blackouts, fuel…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwqpdt.mp3",
      "published": "2026-12-30T21:30:00.000Z",
      "duration": 1049
@@ -29,16 +29,14 @@
      "summary": "In the second of two episodes, Ed Butler tracks the whereabouts and connections of one of Europe's most wanted drug criminals.",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwnb3f.mp3",
      "published": "2026-12-28T21:30:00.000Z",
-     "duration": 1049,
-     "apple": "https://podcasts.apple.com/us/podcast/sierra-leone-tracking-a-drug-kingpin/id261786876?i=1000810115408&uo=4"
+     "duration": 1049
     },
     {
      "title": "Sierra Leone: The cocaine trail",
      "summary": "In the first of two episodes, Ed Butler investigates how one of Europe’s most wanted drug smugglers, Jos Leijdekkers, ended up in Sierra Leone while evading…",
      "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwnbmp.mp3",
      "published": "2026-12-27T21:30:00.000Z",
-     "duration": 1048,
-     "apple": "https://podcasts.apple.com/us/podcast/sierra-leone-the-cocaine-trail/id261786876?i=1000810116139&uo=4"
+     "duration": 1048
     },
     {
      "title": "Power Players: Licence to Bill - James Bond, Robert Pattinson & Amazon Money",
@@ -71,8 +69,7 @@
      "summary": "When you're in a grocery store nowadays, chances are your data is being collected.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/823557dd-6b97-406f-9965-0399850c2730/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=823557dd-6b97-406f-9965-0399850c2730&feed=IFy3imsg&t=podcast&e=nx-s1-6081334&p=510325&d=551&size=8818587",
      "published": "2026-12-30T08:00:00.000Z",
-     "duration": 551,
-     "apple": "https://podcasts.apple.com/us/podcast/can-you-trust-youre-getting-the-same-grocery-prices/id1320118593?i=1000807881546&uo=4"
+     "duration": 551
     },
     {
      "title": "Why are fewer Americans working the night shift? (Encore)",
