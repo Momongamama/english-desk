@@ -1,10 +1,18 @@
 {
- "updated": "2027-01-01T01:58:30.763Z",
+ "updated": "2027-01-01T08:13:53.046Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "published": "2027-01-01T04:10:27.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
   {
    "title": "Will I get the £100 energy payment and when will I receive it?",
    "summary": "Here is what you need to know about the payment that millions will receive from January.",
@@ -26,14 +34,6 @@
    "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
    "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
    "published": "2027-01-01T00:15:13.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Energy bills rise for millions as new price cap kicks in",
-   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "published": "2027-01-01T00:03:35.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -94,18 +94,10 @@
    "section": "tech"
   },
   {
-   "title": "At least 60 dead after avalanche buries Kashmir village",
-   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-   "published": "2027-01-01T01:43:18.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-   "published": "2026-12-31T23:49:15.000Z",
+   "published": "2027-01-01T07:50:49.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -113,7 +105,15 @@
    "title": "Trump says US working to get stranded Americans out of Cuba",
    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "published": "2026-12-31T21:46:27.000Z",
+   "published": "2027-01-01T07:43:07.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+   "published": "2027-01-01T02:52:11.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -130,14 +130,6 @@
    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
    "published": "2026-12-31T20:15:31.000Z",
-   "source": "BBC",
-   "section": "world"
-  },
-  {
-   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
-   "published": "2026-12-31T17:09:13.000Z",
    "source": "BBC",
    "section": "world"
   },
@@ -214,6 +206,14 @@
    "section": "tech"
   },
   {
+   "title": "The year ahead: What the world can expect in 2027",
+   "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+   "published": "2027-01-01T05:00:00.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
    "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
@@ -230,14 +230,6 @@
    "section": "world"
   },
   {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "published": "2026-12-31T09:56:52.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
    "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
    "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
    "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
@@ -246,18 +238,18 @@
    "section": "world"
   },
   {
-   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-   "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-   "published": "2026-12-30T17:31:40.000Z",
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+   "published": "2026-12-31T09:56:52.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-   "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-   "published": "2026-12-30T12:46:19.000Z",
+   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+   "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+   "published": "2026-12-30T17:31:40.000Z",
    "source": "NPR",
    "section": "world"
   }
