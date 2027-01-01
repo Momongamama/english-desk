@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:36:01.627Z",
+ "updated": "2027-01-01T01:58:32.241Z",
  "shows": [
   {
    "id": "business-daily",
@@ -9,6 +9,13 @@
    "cors": false,
    "apple": "https://podcasts.apple.com/us/podcast/business-daily/id261786876?uo=4",
    "episodes": [
+    {
+     "title": "Taking Stock: 2027 - Trump and Xi, will AI prove its worth and Uncrustables",
+     "summary": "After a busy end to 2026, what will 2027 bring for the world of Money and Work? How many times will Presidents Trump and Xi meet? Will AI prove its worth?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvf4dd.mp3",
+     "published": "2026-12-31T21:30:00.000Z",
+     "duration": 1410
+    },
     {
      "title": "Can Cuba’s economy be saved?",
      "summary": "After US military strikes on Havana brought renewed attention to Cuba's economic crisis, we hear from people about daily life amid rolling blackouts, fuel…",
@@ -48,14 +55,6 @@
      "published": "2026-12-24T21:30:00.000Z",
      "duration": 1048,
      "apple": "https://podcasts.apple.com/us/podcast/power-players-licence-to-bill-james-bond-robert-pattinson/id261786876?i=1000810113798&uo=4"
-    },
-    {
-     "title": "2026’s Power Players - Space X lists, Netflix & Paramount and India's Cockroach revolt",
-     "summary": "Anthropic and SpaceX made two of the biggest stock market debuts in history.",
-     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvh8my.mp3",
-     "published": "2026-12-23T21:30:00.000Z",
-     "duration": 1398,
-     "apple": "https://podcasts.apple.com/us/podcast/2026s-power-players-space-x-lists-netflix-paramount/id261786876?i=1000809133039&uo=4"
     }
    ]
   },
@@ -72,8 +71,7 @@
      "summary": "There is a burgeoning effort across the U.S. to revive boardinghouses, aka single room occupancy units or SROs, as a solution to the housing crisis.",
      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/20050a11-57bb-4d85-9ae3-b03edd7d89e8/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=20050a11-57bb-4d85-9ae3-b03edd7d89e8&feed=IFy3imsg&t=podcast&e=nx-s1-6084141&p=510325&d=601&size=9630263",
      "published": "2026-12-31T08:00:00.000Z",
-     "duration": 601,
-     "apple": "https://podcasts.apple.com/us/podcast/why-boardinghouses-could-make-a-comeback/id1320118593?i=1000808101954&uo=4"
+     "duration": 601
     },
     {
      "title": "Can you trust you're getting the same grocery prices as someone else? (Encore)",

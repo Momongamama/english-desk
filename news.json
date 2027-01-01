@@ -1,33 +1,65 @@
 {
- "updated": "2026-12-31T07:56:28.780Z",
+ "updated": "2027-01-01T01:58:30.763Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
+   "title": "Will I get the £100 energy payment and when will I receive it?",
+   "summary": "Here is what you need to know about the payment that millions will receive from January.",
+   "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
+   "published": "2027-01-01T01:36:19.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Four things to consider as energy prices soar",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+   "published": "2027-01-01T01:34:37.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+   "published": "2027-01-01T00:15:13.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "published": "2027-01-01T00:03:35.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "Why has the US banned Chinese cars?",
+   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+   "published": "2026-12-31T15:16:36.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do",
+   "published": "2026-12-31T12:06:55.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
    "title": "Trump signs legislation to ban Chinese cars from US market",
    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
    "published": "2026-12-31T07:20:23.000Z",
    "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
-   "published": "2026-12-30T16:27:31.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-   "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
-   "published": "2026-12-31T00:07:05.000Z",
-   "source": "BBC",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
@@ -35,23 +67,7 @@
    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
    "published": "2026-12-31T01:52:39.000Z",
    "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "published": "2026-12-30T15:32:19.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "published": "2026-12-30T10:47:35.000Z",
-   "source": "BBC",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -62,28 +78,92 @@
    "section": "tech"
   },
   {
-   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+   "published": "2026-12-30T15:32:19.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "published": "2026-12-30T10:47:35.000Z",
+   "source": "BBC",
+   "section": "tech"
+  },
+  {
+   "title": "At least 60 dead after avalanche buries Kashmir village",
+   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "published": "2027-01-01T01:43:18.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "published": "2026-12-31T23:49:15.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+   "published": "2026-12-31T21:46:27.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+   "published": "2027-01-01T01:08:55.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "published": "2026-12-31T06:49:42.000Z",
+   "published": "2026-12-31T20:15:31.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
-   "published": "2026-12-31T06:32:41.000Z",
+   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+   "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+   "published": "2026-12-31T17:09:13.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-   "published": "2026-12-31T02:19:56.000Z",
-   "source": "BBC",
-   "section": "world"
+   "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+   "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+   "published": "2026-12-31T22:50:49.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "2026 was the year that AI became impossible to ignore",
+   "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+   "published": "2026-12-31T17:31:03.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "A Pennsylvania butcher shop gets creative to deal with high costs",
+   "summary": "NPR makes a visit to Urbaniak Brothers Meats in Erie, Penn., to talk about the costs of feeding a family in 2026.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6092694/a-pennsylvania-butcher-shop-gets-creative-to-deal-with-high-costs",
+   "published": "2026-12-31T21:22:56.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
@@ -94,34 +174,18 @@
    "section": "business"
   },
   {
-   "title": "Why are there so many Yemeni coffeeshops popping up?",
-   "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
-   "published": "2026-12-29T21:44:59.000Z",
+   "title": "In 2026, filmmaking turned to the artifice of storytelling",
+   "summary": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+   "published": "2026-12-30T12:00:00.000Z",
    "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-   "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-   "published": "2026-12-29T10:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
+   "section": "tech"
   },
   {
    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
    "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
    "published": "2026-12-29T10:00:00.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "In 2026, filmmaking turned to the artifice of storytelling",
-   "summary": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
-   "published": "2026-12-30T12:00:00.000Z",
    "source": "NPR",
    "section": "tech"
   },
@@ -150,12 +214,36 @@
    "section": "tech"
   },
   {
-   "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
-   "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
-   "published": "2026-12-24T22:41:50.000Z",
+   "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+   "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+   "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+   "published": "2026-12-31T17:24:51.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
+  },
+  {
+   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+   "published": "2026-12-31T11:13:35.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+   "published": "2026-12-31T09:56:52.000Z",
+   "source": "NPR",
+   "section": "world"
+  },
+  {
+   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+   "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+   "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+   "published": "2026-12-31T12:23:21.000Z",
+   "source": "NPR",
+   "section": "world"
   },
   {
    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
@@ -166,42 +254,10 @@
    "section": "world"
   },
   {
-   "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-   "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-   "published": "2026-12-30T12:19:32.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Five moments that defined the U.S.-Cuba relationship",
-   "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-   "published": "2026-12-30T10:45:00.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
    "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
    "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
    "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
    "published": "2026-12-30T12:46:19.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-   "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-   "published": "2026-12-30T12:02:58.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Historian shares what Cubans want for the island's future",
-   "summary": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
-   "published": "2026-12-30T09:42:29.000Z",
    "source": "NPR",
    "section": "world"
   }
