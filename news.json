@@ -1,39 +1,23 @@
 {
- "updated": "2027-01-01T08:13:53.046Z",
+ "updated": "2027-01-02T02:06:03.155Z",
  "sources": [
   "BBC",
   "NPR"
  ],
  "items": [
   {
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "published": "2027-01-01T10:43:50.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
    "published": "2027-01-01T04:10:27.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Will I get the £100 energy payment and when will I receive it?",
-   "summary": "Here is what you need to know about the payment that millions will receive from January.",
-   "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
-   "published": "2027-01-01T01:36:19.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Four things to consider as energy prices soar",
-   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-   "published": "2027-01-01T01:34:37.000Z",
-   "source": "BBC",
-   "section": "business"
-  },
-  {
-   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-   "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
-   "published": "2027-01-01T00:15:13.000Z",
    "source": "BBC",
    "section": "business"
   },
@@ -58,6 +42,14 @@
    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
    "published": "2026-12-31T07:20:23.000Z",
+   "source": "BBC",
+   "section": "business"
+  },
+  {
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+   "published": "2026-12-29T01:44:59.000Z",
    "source": "BBC",
    "section": "tech"
   },
@@ -94,58 +86,66 @@
    "section": "tech"
   },
   {
-   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-   "published": "2027-01-01T07:50:49.000Z",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+   "published": "2027-01-01T17:37:50.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "published": "2027-01-01T07:43:07.000Z",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "published": "2027-01-01T22:20:53.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-   "published": "2027-01-01T02:52:11.000Z",
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+   "published": "2027-01-01T15:21:46.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
-   "published": "2027-01-01T01:08:55.000Z",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+   "published": "2027-01-01T23:42:46.000Z",
    "source": "BBC",
    "section": "world"
   },
   {
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "published": "2026-12-31T20:15:31.000Z",
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+   "published": "2027-01-01T20:38:39.000Z",
    "source": "BBC",
    "section": "world"
+  },
+  {
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+   "published": "2027-01-01T18:18:02.000Z",
+   "source": "BBC",
+   "section": "world"
+  },
+  {
+   "title": "How is AI adoption impacting jobs?",
+   "summary": "Adoption of AI hasn't led to a lot of job losses yet, only a slowdown in hiring for younger workers. Still, uncertainty about the future is driving a lot of anxiety.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
+   "published": "2027-01-01T09:12:44.000Z",
+   "source": "NPR",
+   "section": "business"
   },
   {
    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
    "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
    "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
    "published": "2026-12-31T22:50:49.000Z",
-   "source": "NPR",
-   "section": "business"
-  },
-  {
-   "title": "2026 was the year that AI became impossible to ignore",
-   "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-   "published": "2026-12-31T17:31:03.000Z",
    "source": "NPR",
    "section": "business"
   },
@@ -158,12 +158,28 @@
    "section": "business"
   },
   {
-   "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
-   "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-   "published": "2026-12-30T10:00:00.000Z",
+   "title": "2026 was the year that AI became impossible to ignore",
+   "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+   "published": "2026-12-31T17:31:03.000Z",
    "source": "NPR",
    "section": "business"
+  },
+  {
+   "title": "Honoring the team behind NPR's Morning Edition in 2026",
+   "summary": "NPR's A Martínez gives a year-end shoutout to the people who bring Morning Edition to listeners every day.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6030617/morning-edition-team-2026-behind-the-scenes",
+   "published": "2026-12-31T09:47:56.000Z",
+   "source": "NPR",
+   "section": "business"
+  },
+  {
+   "title": "Machine Gods: The biggest tech story of 2026",
+   "summary": "Machine Gods ' hosts Kevin Roose and Casey Newton unpack their choice for the most iconic tech moment of 2026 – the saga of Nvidia CEO Jensen Huang – and its long-term impact on the AI race.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6087784/machine-gods-the-biggest-tech-story-of-2026",
+   "published": "2027-01-01T21:33:47.000Z",
+   "source": "NPR",
+   "section": "tech"
   },
   {
    "title": "In 2026, filmmaking turned to the artifice of storytelling",
@@ -198,58 +214,50 @@
    "section": "tech"
   },
   {
-   "title": "Faith leaders warn AI personhood would harm society",
-   "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society.",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-   "published": "2026-12-25T22:23:20.000Z",
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "published": "2027-01-01T23:48:46.000Z",
    "source": "NPR",
-   "section": "tech"
+   "section": "world"
+  },
+  {
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+   "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+   "published": "2027-01-01T11:50:49.000Z",
+   "source": "NPR",
+   "section": "world"
   },
   {
    "title": "The year ahead: What the world can expect in 2027",
-   "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba.",
+   "summary": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
    "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
    "published": "2027-01-01T05:00:00.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-   "published": "2026-12-31T17:24:51.000Z",
+   "title": "Avalanches kill dozens in the Indian Himalayas",
+   "summary": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+   "published": "2027-01-01T23:13:48.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-   "published": "2026-12-31T11:13:35.000Z",
+   "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+   "summary": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+   "published": "2027-01-01T22:42:49.000Z",
    "source": "NPR",
    "section": "world"
   },
   {
-   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-   "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-   "published": "2026-12-31T12:23:21.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "published": "2026-12-31T09:56:52.000Z",
-   "source": "NPR",
-   "section": "world"
-  },
-  {
-   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-   "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-   "published": "2026-12-30T17:31:40.000Z",
+   "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+   "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+   "published": "2027-01-01T12:23:19.000Z",
    "source": "NPR",
    "section": "world"
   }
